@@ -2,7 +2,12 @@ This wiki documents our Requirements Engineering work for the Local Service & Er
 
 ## Team
 
-Group 6: João Cordeiro, Alef Keuffer, Daniel Marques, Pedro Monteiro and Nádia Silva.
+Group 6: 
+- João Cordeiro - up202205682@up.pt
+- Alef Keuffer - up202610147@up.pt
+- Daniel Marques - up202306365@up.pt
+- Pedro Monteiro - up202307242@up.pt
+- Nádia Silva - up202305685@up.pt
 
 ## Pages
 
