@@ -8,7 +8,7 @@ Simulated elicitation workshop for our project, following the Requirements Elici
 
 How a student who needs help with an everyday task and a peer who could help **agree on the task**: what it involves, when it happens, what happens if plans change, and what (if anything) is given in return.
 
-**Why this focus:** it covers our three most connected findings, vague scope (F-I12-02), availability and cancellations (F-I12-03) and favours vs. fees (F-I12-01), and the core of the [revised problem statement](../05-synthesis.md) ("mismatched expectations … scope, timing or availability are not clear"). Trust (F-I12-04) appears only as far as it affects agreeing a task.
+**Why this focus:** it covers our three most connected findings, vague scope (F-I12-02), availability and cancellations (F-I12-03) and favours vs. fees (F-I12-01), and the core of the [revised problem statement](https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/blob/main/docs/11-requirements-elicitation/05-synthesis.md) ("mismatched expectations … scope, timing or availability are not clear"). Trust (F-I12-04) appears only as far as it affects agreeing a task.
 
 ### Objective
 
