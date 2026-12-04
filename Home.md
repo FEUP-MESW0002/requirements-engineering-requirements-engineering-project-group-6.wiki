@@ -1,0 +1,1 @@
+This wiki documents our Requirements Engineering work for the Local Service & Errand Helper Network App: an app that connects FEUP students who need a hand with peers who can help.
