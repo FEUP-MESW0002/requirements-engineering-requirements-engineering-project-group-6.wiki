@@ -8,9 +8,9 @@ Students get timely help from a helper who is free at that time ([#42](https://g
 
 | ID | Scenario | Kind | Actors | Requirements shown | Issue |
 |---|---|---|---|---|---|
-| SCN-001 | A student gets help that fits her week | main | Ana, a FEUP student seeking help; Rui, a FEUP student offering help; The system | REQ-STK-001, REQ-STK-003, REQ-STK-020, REQ-STK-021, REQ-SYS-001, REQ-SYS-003, REQ-SYS-004, REQ-SYS-006, REQ-SYS-027 | [#43](https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/issues/43) |
-| SCN-007 | A student providing help cancels the night before and the system reopens the help request | exception | Ana, a FEUP student seeking help; Rui, a FEUP student providing help; Other FEUP students providing help who are free on Saturday morning; The system | REQ-STK-010, REQ-SYS-019, REQ-SYS-020 | [#108](https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/issues/108) |
-| SCN-009 | A hostile actor accepts help requests and cancels at the last minute | exception, misuse | Ana, a FEUP student seeking help; Bruno, a hostile actor registered as a FEUP student providing help; Other FEUP students providing help who are free on Saturday morning; The system | REQ-STK-010, REQ-SYS-019, REQ-SYS-020 | [#158](https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/issues/158) |
+| SCN-001 | A student gets help that fits her week | main | Ana, a student seeking help; Rui, a student offering help; The system | REQ-STK-001, REQ-STK-003, REQ-STK-020, REQ-STK-021, REQ-SYS-001, REQ-SYS-003, REQ-SYS-004, REQ-SYS-006, REQ-SYS-027 | [#43](https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/issues/43) |
+| SCN-007 | A student providing help cancels the night before and the system reopens the help request | exception | Ana, a student seeking help; Rui, a student providing help; Other students providing help who are free on Saturday morning; The system | REQ-STK-010, REQ-SYS-019, REQ-SYS-020 | [#108](https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/issues/108) |
+| SCN-009 | A hostile actor accepts help requests and cancels at the last minute | exception, misuse | Ana, a student seeking help; Bruno, a hostile actor registered as a student providing help; Other students providing help who are free on Saturday morning; The system | REQ-STK-010, REQ-SYS-019, REQ-SYS-020 | [#158](https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/issues/158) |
 
 ## G-004
 
@@ -30,7 +30,7 @@ Seeker and helper agree on the task before committing ([#141](https://github.com
 
 | ID | Scenario | Kind | Actors | Requirements shown | Issue |
 |---|---|---|---|---|---|
-| SCN-008 | Seeker and helper agree a task's details before the helper commits | main | Ana, a FEUP student seeking help; Rui, a FEUP student providing help; The system | REQ-STK-002, REQ-SYS-002, REQ-SYS-005, REQ-SYS-026 | [#30](https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/issues/30) |
+| SCN-008 | Seeker and helper agree a task's details before the helper commits | main | Ana, a student seeking help; Rui, a student providing help; The system | REQ-STK-002, REQ-SYS-002, REQ-SYS-005, REQ-SYS-026 | [#30](https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/issues/30) |
 
 ## G-007
 
@@ -40,7 +40,7 @@ _To be added by the area owner._
 
 ## G-008
 
-Help requests and offers stay legal and appropriate for the FEUP community ([#148](https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/issues/148))
+Help requests and offers stay legal and appropriate for the student community ([#148](https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/issues/148))
 
 _To be added by the area owner._
 

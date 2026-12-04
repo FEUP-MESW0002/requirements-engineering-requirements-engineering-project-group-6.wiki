@@ -24,7 +24,7 @@ graph TD
 | G-005 | Students can trust peers and interact in a safe, appropriate task environment | G-001 | proposed | [#15](https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/issues/15) |
 | G-006 | Seeker and helper agree on the task before committing | G-001 | proposed | [#141](https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/issues/141) |
 | G-007 | Students can judge whether a peer is reliable before committing to a task | G-005 | proposed | [#147](https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/issues/147) |
-| G-008 | Help requests and offers stay legal and appropriate for the FEUP community | G-005 | proposed | [#148](https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/issues/148) |
+| G-008 | Help requests and offers stay legal and appropriate for the student community | G-005 | proposed | [#148](https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/issues/148) |
 
 ## G-001: Students can get help with everyday tasks from their peers
 
@@ -44,7 +44,7 @@ Students get timely help from a helper who is free at that time: a student who a
 
 ## G-004: Students clearly know which everyday tasks fit the platform and newcomers without local networks can access help
 
-Students clearly understand which everyday tasks belong on the platform versus out-of-scope activities, and newcomers or international students who lack established local friend networks can easily request everyday peer help and reach existing AEFEUP support initiatives.
+Students clearly understand which everyday tasks belong on the platform versus out-of-scope activities, and newcomers or international students who lack established local friend networks can easily request everyday peer help and reach existing support initiatives run by student associations, such as AEFEUP.
 
 - Issue: [#20](https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/issues/20)
 - Refines: G-001 [#54](https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/issues/54)
@@ -75,9 +75,9 @@ Students seeking or providing help can judge whether a peer is reliable before t
 - Refines: G-005 [#15](https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/issues/15)
 - Source: W-02, W-03, W-04, F-I12-04
 
-## G-008: Help requests and offers stay legal and appropriate for the FEUP community
+## G-008: Help requests and offers stay legal and appropriate for the student community
 
-The platform keeps help requests and offers legal, safe and appropriate for the FEUP community, so that no student meets illegal services, academic misconduct or harmful content through it.
+The platform keeps help requests and offers legal, safe and appropriate for the UPorto student community, so that no student meets illegal services, academic misconduct or harmful content through it.
 
 - Issue: [#148](https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/issues/148)
 - Refines: G-005 [#15](https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/issues/15)

@@ -54,7 +54,7 @@ _To be added by the area owner._
 
 ## G-008
 
-Help requests and offers stay legal and appropriate for the FEUP community ([#148](https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/issues/148))
+Help requests and offers stay legal and appropriate for the student community ([#148](https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/issues/148))
 
 _To be added by the area owner._
 
