@@ -27,3 +27,19 @@ Group 6:
 - **Baselines.** Each milestone (v0.1, v0.2, …) is a baseline. An issue's milestone is the baseline it belongs to, and its Changelog records the version of each change.
 - **Never closed to mark work done.** Rejected artefacts stay open with `status:rejected`, so their history and links are kept.
 - **Student** means a person currently enrolled at UPorto, including exchange students (see the repo's GLOSSARY.md).
+
+## Definition of Ready and approval
+
+No further validation with stakeholders is planned, so requirements are approved by internal team review.
+
+**Definition of Ready** (course guide, [Lean Requirements Management with GitHub](https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/blob/main/docs/00.01-assets/Lean%20Requirements%20Management%20with%20GitHub.pdf), §10 Quality Gates):
+
+- Unique ID and type set; title and statement clear
+- Acceptance criteria present and testable
+- Rationale and source captured
+- Upstream links (goal/scenario) identified or justified
+- Priority assigned; owner assigned
+
+**Definition of Done** (same section): "Implemented and verified (test/validation evidence linked); Traceability complete (upstream/downstream); Documentation updated (Wiki, specs); Approved by designated stakeholders; status:done".
+
+**Approval.** A requirement is approved after an internal team review: a team member who is not the owner checks it against the Definition of Ready, comments on the issue, and adds "Approved (internal team review by &lt;name&gt;)" to its changelog. Status flow: proposed → in-validation → approved.
