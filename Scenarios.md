@@ -30,7 +30,7 @@ Seeker and helper agree on the task before committing ([#141](https://github.com
 
 | ID | Scenario | Kind | Actors | Requirements shown | Issue |
 |---|---|---|---|---|---|
-| SCN-008 | Seeker and helper agree a task's details before the helper commits | main | Ana, a student seeking help; Rui, a student providing help; The system | REQ-STK-002, REQ-SYS-002, REQ-SYS-005, REQ-SYS-026 | [#30](https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/issues/30) |
+| SCN-008 | Seeker and helper agree a task's details before the helper commits | main | Ana, a student seeking help; Rui, a student providing help; The system | REQ-STK-002, REQ-SYS-002, REQ-SYS-005 | [#30](https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/issues/30) |
 
 ## G-007
 
