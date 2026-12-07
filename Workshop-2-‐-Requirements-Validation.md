@@ -47,7 +47,7 @@ Participants play their stakeholder from their own experience as FEUP students w
 ### Goals Discussed
 
 | Goal ID | Statement | Validation Status | Feedback |
-|---|---|---|---|---|
+|---|---|---|---|
 | **G-002** | Students can request help in exchange for compensation | **Rejected** | Shifts focus away from voluntary peer solidarity |
 | **G-003** | Students get timely help from a helper who is free at that time | **Accepted** | Aligns with the core need for timely availability and quick task matching |
 | **G-005** | Students can trust peers and interact in a safe, appropriate task environment | **Accepted** | Essential for tasks involving personal belongings, homes, and campus safety|
@@ -55,7 +55,7 @@ Participants play their stakeholder from their own experience as FEUP students w
 ### Requirements Discussed
 
 | Req ID | Statement | Validation Status | Feedback |
-|---|---|---|---|---|---|
+|---|---|---|---|
 | **REQ-STK-001** | A student who asks for help needs to know in time when nobody has offered to help |**Accepted** | Prevents seekers from waiting indefinitely without feedback so they can make alternative plans |
 | **REQ-STK-002** | Seeker and helper need to know what a task involves and when before committing | **Accepted** | Prevents vague scope and mismatched expectations before either party commits |
 | **REQ-STK-004** | Students need to agree on compensation before accepting help | **Rejected** | Follows the rejection of G-002; formalizing compensation upfront is unnecessary because the platform is supposed to focus strictly on voluntary peer help/favours |
