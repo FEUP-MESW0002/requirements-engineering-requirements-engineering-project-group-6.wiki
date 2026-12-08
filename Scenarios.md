@@ -1,6 +1,6 @@
 # Scenarios
 
-**Source of truth: the issues.** This page is generated from them on 2026-12-07 and lists only IDs, titles and links; read each issue for its statement and status. Live views: [goals](https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/issues?q=is%3Aopen+label%3Atype%3Agoal) · [stakeholder requirements](https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/issues?q=is%3Aopen+label%3Atype%3Areq-stakeholder) · [system requirements](https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/issues?q=is%3Aopen+label%3Atype%3Areq-system) · [quality requirements](https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/issues?q=is%3Aopen+label%3Atype%3Areq-quality) · [scenarios](https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/issues?q=is%3Aopen+label%3Atype%3Ascenario) · [board #24](https://github.com/orgs/FEUP-MESW0002/projects/24)
+**Source of truth: the issues.** This page is generated from them on 2026-12-08 and lists only IDs, titles and links; read each issue for its statement and status. Live views: [goals](https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/issues?q=is%3Aopen+label%3Atype%3Agoal) · [stakeholder requirements](https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/issues?q=is%3Aopen+label%3Atype%3Areq-stakeholder) · [system requirements](https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/issues?q=is%3Aopen+label%3Atype%3Areq-system) · [quality requirements](https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/issues?q=is%3Aopen+label%3Atype%3Areq-quality) · [scenarios](https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/issues?q=is%3Aopen+label%3Atype%3Ascenario) · [board #24](https://github.com/orgs/FEUP-MESW0002/projects/24)
 
 Each scenario satisfies a goal and shows its requirements in use: a main scenario, plus exception and misuse scenarios. Seeker and helper are actor roles played by the same stakeholder, a UPorto student.
 
@@ -10,7 +10,7 @@ Students get timely help from a helper who is free at that time ([#42](https://g
 
 | ID | Scenario | Kind | Requirements shown | Issue |
 |---|---|---|---|---|
-| SCN-001 | A student gets help that fits her week | main | REQ-STK-001, REQ-STK-003, REQ-STK-020, REQ-STK-021, REQ-SYS-001, REQ-SYS-003, REQ-SYS-004, REQ-SYS-006, REQ-SYS-027 | [#43](https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/issues/43) |
+| SCN-001 | A student gets help that fits her week | main | REQ-QLT-022, REQ-STK-001, REQ-STK-003, REQ-STK-020, REQ-STK-021, REQ-SYS-001, REQ-SYS-003, REQ-SYS-004, REQ-SYS-006, REQ-SYS-027 | [#43](https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/issues/43) |
 | SCN-007 | A student providing help cancels the night before and the system reopens the help request | exception | REQ-STK-010, REQ-SYS-019, REQ-SYS-020 | [#108](https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/issues/108) |
 | SCN-009 | A hostile actor accepts help requests and cancels at the last minute | exception, misuse | REQ-STK-010, REQ-SYS-019, REQ-SYS-020 | [#158](https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/issues/158) |
 
@@ -32,7 +32,7 @@ Seeker and helper agree on the task before committing ([#141](https://github.com
 
 | ID | Scenario | Kind | Requirements shown | Issue |
 |---|---|---|---|---|
-| SCN-008 | Seeker and helper agree a task's details before the helper commits | main | REQ-STK-002, REQ-SYS-002, REQ-SYS-005 | [#30](https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/issues/30) |
+| SCN-008 | Seeker and helper agree a task's details before the helper commits | main | REQ-QLT-023, REQ-STK-002, REQ-SYS-002, REQ-SYS-005 | [#30](https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/issues/30) |
 
 ## G-007
 
