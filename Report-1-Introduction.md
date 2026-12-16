@@ -40,12 +40,6 @@ After this introduction, the report has four parts:
   links each goal to its scenarios and requirements, and the records of
   the three interviews.
 
-There is no system requirements specification (SyRS). The standard notes
-that when the software is part of a larger system, there would typically
-be a requirement specification stating the interfaces between the system
-and its software ([ISO/IEC/IEEE 2018, sec. 8.5.1](#ref-iso29148),
-p. 56). The platform is software only, so a SyRS would repeat the SRS.
-
 ## How this report is built
 
 Each goal, requirement and scenario has one home: its GitHub issue.
