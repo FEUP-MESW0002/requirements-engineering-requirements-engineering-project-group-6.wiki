@@ -218,12 +218,16 @@ wiki’s index pages and this report follow it.
   and, where set, a `priority:*` and an `area:*` label, from the guide’s
   labelling scheme ([MESW0002 Requirements Engineering 2025, sec.
   3](#ref-leanrmgithub)).
-- **Traceability.** A stakeholder requirement names the goal it derives
-  from, a system or quality requirement the stakeholder requirement it
-  derives from, and a scenario the goal it satisfies, and each is a
-  sub-issue of that parent. A goal refined into sub-goals lists them.
-  The [traceability matrix](Report-5-Appendices#traceability-matrix) in the appendix is
-  generated from these links.
+- **Traceability.** A system or quality requirement names the
+  stakeholder requirements it derives from. It may derive from several,
+  or from none when it traces straight to the stakeholder need in its
+  Source ([ISO/IEC/IEEE 2018, sec. 6.4.3.5](#ref-iso29148), pp. 40–41).
+  A stakeholder requirement names the goal it derives from, if any; it
+  need not sit under a goal. A scenario names the goal it satisfies.
+  Each item is a sub-issue of the first parent it lists, since GitHub
+  gives a sub-issue only one parent. A goal refined into sub-goals lists
+  them. The [traceability matrix](Report-5-Appendices#traceability-matrix) in the appendix
+  is generated from these links.
 - **Changelog.** Each issue keeps a changelog table, one row per change,
   with the version of the change.
 - **Rejection.** A rejected item stays open, labelled `status:rejected`,
@@ -239,8 +243,13 @@ Project 24), whose fields are:
 - **Status:** Proposed, Analyzed, In validation, Approved or Rejected,
   matching the `status:*` label.
 - **Kind:** Goal, Requirement, Scenario or Task.
-- **Source:** the finding IDs the item comes from, such as
-  `W-12, F-I12-03`.
+- **Source:** the finding, belief or stakeholder IDs the item comes
+  from, such as `W-12, F-I12-03`; a regulation, such as `GDPR Art. 17`,
+  since a regulatory authority is a stakeholder ([ISO/IEC/IEEE 2018,
+  sec. 5.2.2](#ref-iso29148), p. 10); or `Team analysis` for an item
+  with no elicitation evidence. A team-analysis item gives a Rationale
+  ([ISO/IEC/IEEE 2018, sec. 6.4.3.3](#ref-iso29148), p. 37), and review
+  approves or rejects it.
 - **Validator:** the team member who reviews the item.
 - **Spec Section:** the section of Part I or Part II that is the item’s
   home. Goals, stakeholder requirements and scenarios belong to the
@@ -285,6 +294,14 @@ Done option.
 # References
 
 <div id="refs" class="references csl-bib-body hanging-indent">
+
+<div id="ref-iso29148" class="csl-entry">
+
+ISO/IEC/IEEE. 2018. *Systems and Software Engineering — Life Cycle
+Processes — Requirements Engineering*. ISO/IEC/IEEE 29148:2018.
+International Organization for Standardization.
+
+</div>
 
 <div id="ref-leanrmgithub" class="csl-entry">
 
