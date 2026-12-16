@@ -2,6 +2,8 @@
 
 Simulated elicitation workshop for our project, following the Requirements Elicitation Simulation Workshop lab guide (Gil Gonçalves & Jorge Melegati). Fellow students from other groups play our stakeholders. The people playing the stakeholders are real students, but they are still playing a role (except the generic student, who answers as themselves), so findings are candidates until validated.
 
+<a id="workshop-scope"></a>
+
 ## Scope
 
 ### Focus
@@ -160,6 +162,7 @@ Ask whether any topic was missed, then close and thank the stakeholders.
 ### R1
 
 - **Stakeholder:** FEUP Student
+- **Origin:** Real
 - **Classification:** Finding Help
 - **Recorded by:** Nádia Silva
 
@@ -168,6 +171,7 @@ Students often rely on friends and personal networks to find help, as finding av
 ### R2
 
 - **Stakeholder:** FEUP Student
+- **Origin:** Real
 - **Classification:** Transportation
 - **Recorded by:** Nádia Silva
 
@@ -176,6 +180,7 @@ Students living in areas with limited public transportation may struggle to comm
 ### R3
 
 - **Stakeholder:** FEUP Student
+- **Origin:** Real
 - **Classification:** Service Discovery
 - **Recorded by:** Nádia Silva
 
@@ -184,6 +189,7 @@ Students offering services, such as private tutoring, may struggle to promote th
 ### R4
 
 - **Stakeholder:** Student Seeking Help
+- **Origin:** Role-played
 - **Classification:** Trust & Safety
 - **Recorded by:** Nádia Silva
 
@@ -192,6 +198,7 @@ Finding reliable people is particularly important for tasks involving homes or p
 ### R5
 
 - **Stakeholder:** Student Seeking Help
+- **Origin:** Role-played
 - **Classification:** Reputation System
 - **Recorded by:** Nádia Silva
 
@@ -200,6 +207,7 @@ Reviews, ratings and task history could help students assess the reliability of 
 ### R6
 
 - **Stakeholder:** Student Seeking Help
+- **Origin:** Role-played
 - **Classification:** Compensation
 - **Recorded by:** Nádia Silva
 
@@ -208,6 +216,7 @@ Two compensation models were suggested: direct monetary payments and a points-ba
 ### R7
 
 - **Stakeholder:** Student Seeking Help
+- **Origin:** Role-played
 - **Classification:** Payment Protection
 - **Recorded by:** Nádia Silva
 
@@ -216,6 +225,7 @@ Payments could be released only after task completion and confirmation from the 
 ### R8
 
 - **Stakeholder:** Student Providing Help
+- **Origin:** Role-played
 - **Classification:** Safety & Moderation
 - **Recorded by:** Nádia Silva
 
@@ -225,6 +235,7 @@ Filters should prevent illegal or inappropriate activities from being requested 
 ### R9
 
 - **Stakeholder:** Student Providing Help
+- **Origin:** Role-played
 - **Classification:** Usability & Priorities
 - **Recorded by:** Daniel Marques
 
@@ -233,6 +244,7 @@ Since the platform is primarily aimed at students seeking help, requesting help 
 ### R10
 
 - **Stakeholder:** Student Providing Help
+- **Origin:** Role-played
 - **Classification:** Reputation System
 - **Recorded by:** Daniel Marques
 
@@ -241,6 +253,7 @@ Reviews and ratings should apply to both students offering help and students req
 ### R11
 
 - **Stakeholder:** AEFEUP
+- **Origin:** Role-played
 - **Classification:** Community & Accessibility
 - **Recorded by:** Daniel Marques
 
@@ -249,6 +262,7 @@ Students joining FEUP later or coming from abroad may struggle to build connecti
 ### R12
 
 - **Stakeholder:** AEFEUP
+- **Origin:** Role-played
 - **Classification:** Compensation
 - **Recorded by:** Daniel Marques
 
@@ -280,24 +294,24 @@ My live notes are timed from the session start at 09:30; times are approximate, 
 ## Candidate findings and validation
 
 
-| ID | Type | Statement | Source (record #) | Validation status |
-|---|---|---|---|---|
-| W-01 | Assumption | Students often find help through friends and personal networks, and finding someone available is hard. Asked to recall a recent time they needed or gave help, the students struggled, which questions B1 and B3 | R1; Alef's broad commentary | Confirmed |
-| W-02 | Requirement | For tasks in someone's home or with their belongings, the seeker needs to be able to judge whether a helper is reliable (damage, theft, safety). "Safety" was not probed | R4; Obs ~09:53 | Confirmed |
-| W-03 | Requested solution | Reviews, ratings and task history, for both helpers and seekers, to assess reliability. Need behind it: W-02 | R5, R10; Obs ~10:00 | Confirmed |
-| W-04 | Open question | Should help given as a favour be rated? The seeker wants ratings to judge helpers' reliability (R5); the provider accepts ratings but finds them more fitting for paid help and less comfortable for favours (R10), and in the session accepted reviews when paid, not for favours. It becomes a conflict only if seekers also want favour-helpers rated, which nobody asked; nor did anyone ask the provider why | R5, R10; Obs ~10:00 | Confirmed |
-| W-05 | Open question | Should help be a favour, paid, or earned as points? AEFEUP: voluntary help builds solidarity, while money may draw people into longer or specialised tasks (B3, B5) | R6, R12; Obs ~10:02 | Confirmed |
-| W-06 | Requested solution | Release payment only after the task is done and the seeker confirms it; negative feedback triggers a report. Payment processing is out of scope | R7; Obs ~10:02 | Confirmed |
-| W-07 | Requested solution | Filters against illegal or inappropriate requests and offers, moderated by FEUP community members | R8; Obs ~10:03 | Confirmed |
-| W-08 | Requested solution | Give requesting help priority over advertising availability | R9; Obs, provider overall | Confirmed |
-| W-09 | Open question | How would a helper show when they are available? The provider asked us; the observer's record doesn't record their own answer | Obs ~10:00 | Open (not covered in the read-back) |
-| W-10 | Open question | The seeker raised high price as a concern; what counts as "high price", and how does the provider see it? | Obs ~09:53 | Open (not covered in the read-back) |
-| W-11 | Open question | Which tasks count as everyday help (pets, plants)? A stakeholder asked during the session | Obs ~09:45 | Open (not covered in the read-back) |
-| W-12 | Open question | How do students currently agree a task's scope and timing, and what happens on a cancellation? No record answers it | Absent from R1–R12; noted on review of the record | Open (not covered in the read-back) |
-| W-13 | Out of scope | Transport to FEUP for students in areas with little public transport | R2 | Confirmed |
-| W-14 | Out of scope | Promoting tutoring services (tutoring is excluded in the scope) | R3; Obs ~10:03 | Confirmed |
-| W-15 | Open question | Students who join FEUP late or come from abroad may struggle to build connections and find help; AEFEUP is interested in making existing support initiatives easier to reach. Do these students need help more often than others (B1)? Bears on the groups F-I12-06 says we haven't covered | R11 | Open (not covered in the read-back) |
-| W-16 | Open question | AEFEUP, speaking from personal experience rather than for the association, once joined a platform and heard nothing back for two months. How long will a student wait for a reply, from the platform or from a peer, before giving up (B2)? | Obs ~09:55 | Open (not covered in the read-back) |
+| ID | Type | Statement | Source (record #) | Validation status | Read-back evidence |
+|---|---|---|---|---|---|
+| W-01 | Assumption | Students often find help through friends and personal networks, and finding someone available is hard. Asked to recall a recent time they needed or gave help, the students struggled, which questions B1 and B3 | R1; Alef's broad commentary | Confirmed |  |
+| W-02 | Requirement | For tasks in someone's home or with their belongings, the seeker needs to be able to judge whether a helper is reliable (damage, theft, safety). "Safety" was not probed | R4; Obs ~09:53 | Confirmed |  |
+| W-03 | Requested solution | Reviews, ratings and task history, for both helpers and seekers, to assess reliability. Need behind it: W-02 | R5, R10; Obs ~10:00 | Confirmed |  |
+| W-04 | Open question | Should help given as a favour be rated? The seeker wants ratings to judge helpers' reliability (R5); the provider accepts ratings but finds them more fitting for paid help and less comfortable for favours (R10), and in the session accepted reviews when paid, not for favours. It becomes a conflict only if seekers also want favour-helpers rated, which nobody asked; nor did anyone ask the provider why | R5, R10; Obs ~10:00 | Confirmed |  |
+| W-05 | Open question | Should help be a favour, paid, or earned as points? AEFEUP: voluntary help builds solidarity, while money may draw people into longer or specialised tasks (B3, B5) | R6, R12; Obs ~10:02 | Confirmed |  |
+| W-06 | Requested solution | Release payment only after the task is done and the seeker confirms it; negative feedback triggers a report. Payment processing is out of scope | R7; Obs ~10:02 | Confirmed |  |
+| W-07 | Requested solution | Filters against illegal or inappropriate requests and offers, moderated by FEUP community members | R8; Obs ~10:03 | Confirmed |  |
+| W-08 | Requested solution | Give requesting help priority over advertising availability | R9; Obs, provider overall | Confirmed |  |
+| W-09 | Open question | How would a helper show when they are available? The provider asked us; the observer's record doesn't record their own answer | Obs ~10:00 | Open (not covered in the read-back) |  |
+| W-10 | Open question | The seeker raised high price as a concern; what counts as "high price", and how does the provider see it? | Obs ~09:53 | Open (not covered in the read-back) |  |
+| W-11 | Open question | Which tasks count as everyday help (pets, plants)? A stakeholder asked during the session | Obs ~09:45 | Open (not covered in the read-back) |  |
+| W-12 | Open question | How do students currently agree a task's scope and timing, and what happens on a cancellation? No record answers it | Absent from R1–R12; noted on review of the record | Open (not covered in the read-back) |  |
+| W-13 | Out of scope | Transport to FEUP for students in areas with little public transport | R2 | Confirmed |  |
+| W-14 | Out of scope | Promoting tutoring services (tutoring is excluded in the scope) | R3; Obs ~10:03 | Confirmed |  |
+| W-15 | Open question | Students who join FEUP late or come from abroad may struggle to build connections and find help; AEFEUP is interested in making existing support initiatives easier to reach. Do these students need help more often than others (B1)? Bears on the groups F-I12-06 says we haven't covered | R11 | Open (not covered in the read-back) |  |
+| W-16 | Open question | AEFEUP, speaking from personal experience rather than for the association, once joined a platform and heard nothing back for two months. How long will a student wait for a reply, from the platform or from a peer, before giving up (B2)? | Obs ~09:55 | Open (not covered in the read-back) |  |
 
 ## Reflection
 
