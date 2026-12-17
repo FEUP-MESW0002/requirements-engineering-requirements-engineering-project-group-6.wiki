@@ -163,9 +163,9 @@ the request another chance. W-16 stayed open; the team set the limit on
 
 - W-16: AEFEUP joined a platform and heard nothing back for two months
   (Obs ~09:55)
-- Team decision, 4 Dec 2026 (value not validated with stakeholders): the
-  reply limit is half of the time between publication and the start of
-  the time window
+- Team decision, 2026-12-04 (value not validated with stakeholders):
+  [Team decisions on values not validated with
+  stakeholders](https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/blob/main/docs/meetings/2026-12-16-team-decisions-on-values.md#d1-reply-limit)
 
 #### REQ-SYS-002 — Reject a help request without a description, time window or duration
 
@@ -235,9 +235,9 @@ helpers (#214 REQ-SYS-027).
   effort; same-day help cannot be assumed (Constraint, B1, B3)
 - W-08: Requesting help has priority over advertising availability (why
   this is optional)
-- Team decision, 4 Dec 2026 (value not validated with stakeholders):
-  helpers free at the time are both listed first (this requirement) and
-  notified (#214 REQ-SYS-027)
+- Team decision, 2026-12-04 (value not validated with stakeholders):
+  [Team decisions on values not validated with
+  stakeholders](https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/blob/main/docs/meetings/2026-12-16-team-decisions-on-values.md#d2-helpers-free-at-the-time-are-listed-first-and-notified)
 
 #### REQ-SYS-004 — Track each offer’s state and notify the helper when it changes
 
@@ -308,9 +308,9 @@ matches what was agreed (F-I12-02).
   frustration (Need, B3)
 - F-I12-03: Last-minute cancellations and same-day needs are hard
   (Constraint, B1, B3)
-- Team decision, 4 Dec 2026 (value not validated with stakeholders): the
-  confirmation limit is 25% of the time between the change and the start
-  of the task
+- Team decision, 2026-12-04 (value not validated with stakeholders):
+  [Team decisions on values not validated with
+  stakeholders](https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/blob/main/docs/meetings/2026-12-16-team-decisions-on-values.md#d4-confirmation-limit-after-a-change)
 
 #### REQ-SYS-011 — Require seekers to select an everyday-help category when creating a request
 
@@ -340,7 +340,8 @@ out-of-scope requests (W-11) and reduces wasted time from vague scope
 
 - W-11: Which tasks count as everyday help (pets, plants)? (Obs ~09:45)
 - F-I12-02, F-I3-03
-- Workshop Scope (`01-scope.md`)
+- [Workshop
+  scope](https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/wiki/Workshop-1-%E2%80%90-Requirements-Elicitation#workshop-scope)
 
 #### REQ-SYS-012 — Show students only the support initiatives marked as active
 
@@ -433,7 +434,6 @@ R11).
   support initiatives easier to reach (open question, R11)
 - F-I12-06, F-I3-04: Newcomers and international students lack local
   networks (contrasting with W-01)
-- Stakeholder: AEFEUP
 
 #### REQ-SYS-017 — Prevent publication of illegal or inappropriate task requests and offers
 
@@ -580,9 +580,9 @@ the request first. The team decided on 4 Dec to do both.
 - W-09: How would a helper show when they are available? (open question)
 - F-I12-03: Whether a helper says yes depends on free time, distance and
   effort (Constraint, B1, B3)
-- Team decision, 4 Dec 2026 (value not validated with stakeholders):
-  helpers free at the time are both listed first (#33 REQ-SYS-003) and
-  notified
+- Team decision, 2026-12-04 (value not validated with stakeholders):
+  [Team decisions on values not validated with
+  stakeholders](https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/blob/main/docs/meetings/2026-12-16-team-decisions-on-values.md#d2-helpers-free-at-the-time-are-listed-first-and-notified)
 
 ### Performance requirements
 
@@ -619,8 +619,9 @@ limits already set (half of the time before the task in \#10, 25% in
   (Obs ~09:55)
 - F-I12-03: Whether a helper says yes depends on free time, distance and
   effort (Constraint, B1, B3)
-- Notification delay limit: Team decision, 8 Dec 2026 (value not
-  validated with stakeholders)
+- Team decision, 2026-12-08 (value not validated with stakeholders):
+  [Team decisions on values not validated with
+  stakeholders](https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/blob/main/docs/meetings/2026-12-16-team-decisions-on-values.md#d6-notification-delay-limit)
 
 ### Usability requirements
 
@@ -656,8 +657,9 @@ of the rejected \#186 REQ-QLT-011 (first-time onboarding).
 - F-I12-02: Vague scope at request time leads to wasted time and
   frustration (Need, B3)
 - W-08: Give requesting help priority over advertising availability (R9)
-- Publishing time limit and success rate: Team decision, 8 Dec 2026
-  (value not validated with stakeholders)
+- Team decision, 2026-12-08 (value not validated with stakeholders):
+  [Team decisions on values not validated with
+  stakeholders](https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/blob/main/docs/meetings/2026-12-16-team-decisions-on-values.md#d7-publishing-time-limit)
 
 ### Interface requirements
 
@@ -699,8 +701,9 @@ availability.
   this is optional)
 - F-I12-03: Whether a helper says yes depends on free time, distance and
   effort (Constraint, B1, B3)
-- Team decision, 4 Dec 2026 (value not validated with stakeholders):
-  availability is given as weekly slots, each edited on its own
+- Team decision, 2026-12-04 (value not validated with stakeholders):
+  [Team decisions on values not validated with
+  stakeholders](https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/blob/main/docs/meetings/2026-12-16-team-decisions-on-values.md#d3-weekly-availability-slots)
 
 #### REQ-SYS-010 — Each task has a completion status
 
@@ -709,33 +712,46 @@ availability.
 
 **Statement**
 
-Each task shall have one of the following statuses:
-
-- Proposed: The task has been created but no helper has accepted it yet.
-- In progress: A helper has accepted the task, but it has not yet been
-  completed.
-- Completed: The task has been completed as agreed.
-- Not completed: The task was not completed as agreed.
+The system shall record the outcome submitted by the student seeking
+help for an agreed task (either **Completed as agreed** or **Not
+completed as agreed**) and display it to both participating students.
 
 **Acceptance criteria**
 
-- Each newly created task is assigned the Proposed status.
-- When a helper accepts a task, its status changes to In progress.
-- The task can be marked as Completed after its completion is confirmed.
-- The task can be marked as Not completed if it is not completed as
-  agreed.
-- The system records the current status of each task.
-- Both the requester and helper can view the task’s current status.
+- **Before outcome submission:** For an agreed task that has not been
+  cancelled, both the student seeking help and the student providing
+  help see that no completion outcome has been recorded yet (pending
+  confirmation).
+- **Submitting “Completed as agreed”:** When the student seeking help
+  submits the outcome **Completed as agreed**, the system records this
+  outcome and displays **Completed as agreed** to both participating
+  students.
+- **Submitting “Not completed as agreed”:** When the student seeking
+  help submits the outcome **Not completed as agreed**, the system
+  records this outcome and displays **Not completed as agreed** to both
+  participating students.
+- **Immutability / finality:** Once an outcome is recorded, both
+  students can view the final outcome on the task record.
+- **Separation from cancellations:** If an agreed task is cancelled
+  (handled under \#110 / REQ-SYS-019 and \#111 / REQ-SYS-020), the task
+  is marked as cancelled rather than recording a **Not completed as
+  agreed** outcome, and no completion outcome submission is required.
 
 **Rationale**
 
-Recording task statuses allows the system to track the progress and
-outcome of each task, making its current state clear to the involved
-students.
+Recording whether an agreed task was completed as expected provides
+transparent closure for both the requester and the helper and builds a
+reliable completion history (validated in Workshop 2 as a key signal for
+assessing peer reliability). Keeping post-task outcomes distinct from
+cancellations ensures accurate reliability records.
 
 **Source**
 
-- W-12: How do students agree a task’s scope and timing
+- [Workshop 2 finding on completion history as a reliability
+  signal](https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/wiki/Workshop-2-%E2%80%90-Requirements-Validation#resulting-project-changes)
+- Team decision, 2026-12-16 (value not validated with stakeholders):
+  [Team decisions on values not validated with
+  stakeholders](https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/blob/main/docs/meetings/2026-12-16-team-decisions-on-values.md#d8-task-closure-needs-a-recorded-outcome)
 
 #### REQ-SYS-023 — Store an optional “New to UPorto” indicator for each student, off by default
 
@@ -868,9 +884,10 @@ from the chosen authentication mechanism (#196 REQ-SYS-025).
 - F-I12-04: Trust depends on knowing the person and on the task’s risk;
   the underlying need is confidence that a helper is reliable
   (Constraint, B2, B4)
-- Grilling record
-  `docs/grilling/2026-12-04-uporto-signin-and-password-requirements.md`
-  (decisions 6, 9)
+- Team decision, 2026-12-04 (value not validated with stakeholders):
+  [Grilling record: UPorto sign-in, password requirements, and UPorto
+  student
+  scope](https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/blob/main/docs/grilling/2026-12-04-uporto-signin-and-password-requirements.md)
 
 #### Maintainability
 

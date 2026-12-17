@@ -214,14 +214,14 @@ cancels, the other finds out in time to make other arrangements.
 - At least 80% of help requests receive a first offer before half of the
   time between their publication and the start of their time window has
   passed; the rest trigger the notification in \#10 REQ-SYS-001. Team
-  decision, 4 Dec 2026 (not validated with stakeholders).
+  decision (value not validated with stakeholders; see Source).
 - At least half of the first offers on help requests come from helpers
   whose availability slots cover the request’s time window (#33
-  REQ-SYS-003, \#214 REQ-SYS-027). Team decision, 4 Dec 2026 (not
-  validated with stakeholders).
+  REQ-SYS-003, \#214 REQ-SYS-027). Team decision (value not validated
+  with stakeholders; see Source).
 - Fewer than 10% of accepted tasks are cancelled by either side less
-  than 24 hours before the task starts. Team decision, 4 Dec 2026 (not
-  validated with stakeholders).
+  than 24 hours before the task starts. Team decision (value not
+  validated with stakeholders; see Source).
 
 **Source**
 
@@ -232,6 +232,9 @@ cancels, the other finds out in time to make other arrangements.
   agreeing scope and timing is in \#141 G-006)
 - F-I12-03: Whether a helper says yes depends on free time, distance and
   effort (Constraint, B1, B3)
+- Team decision, 2026-12-04 (value not validated with stakeholders):
+  [Team decisions on values not validated with
+  stakeholders](https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/blob/main/docs/meetings/2026-12-16-team-decisions-on-values.md#d5-goal-success-criteria)
 
 #### G-004 — Students know what the platform is for and students without local networks are not left out
 
@@ -313,11 +316,11 @@ by \#20 G-004.
 
 - Fewer than 10% of accepted help requests have their task description,
   time window or estimated duration changed after the helper accepted.
-  Team decision, 4 Dec 2026 (not validated with stakeholders).
+  Team decision (value not validated with stakeholders; see Source).
 - When they are changed, at least 90% are confirmed again by the helper
   within 25% of the time between the change and the start of the task
-  (#59 REQ-SYS-005). Team decision, 4 Dec 2026 (not validated with
-  stakeholders).
+  (#59 REQ-SYS-005). Team decision (value not validated with
+  stakeholders; see Source).
 
 **Source**
 
@@ -325,6 +328,9 @@ by \#20 G-004.
   the cancellation part is in \#42 G-003)
 - F-I12-02: Vague scope at request time leads to wasted time and
   frustration (Need, B3)
+- Team decision, 2026-12-04 (value not validated with stakeholders):
+  [Team decisions on values not validated with
+  stakeholders](https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/blob/main/docs/meetings/2026-12-16-team-decisions-on-values.md#d5-goal-success-criteria)
 
 #### G-007 — Students can judge whether a peer is reliable before committing to a task
 
@@ -528,8 +534,9 @@ or negotiating invalid requests (F-I12-02).
   frustration (Need, B3)
 - F-I3-03: Bureaucracy and information-only queries fall outside
   practical task scope
-- Workshop Scope (`01-scope.md`): In scope (everyday errands); Out of
-  scope (tutoring)
+- [Workshop
+  scope](https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/wiki/Workshop-1-%E2%80%90-Requirements-Elicitation#workshop-scope):
+  In scope (everyday errands); Out of scope (tutoring)
 
 #### REQ-STK-009 — Students need a safe and appropriate task environment free from harmful or illegal content
 
@@ -677,9 +684,9 @@ which this requirement used to include, is now \#211 REQ-STK-020.
 
 - W-16: AEFEUP joined a platform and heard nothing back for two months
   (Obs ~09:55)
-- Team decision, 4 Dec 2026 (value not validated with stakeholders): the
-  reply limit is half of the time between publishing the help request
-  and the start of the task
+- Team decision, 2026-12-04 (value not validated with stakeholders):
+  [Team decisions on values not validated with
+  stakeholders](https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/blob/main/docs/meetings/2026-12-16-team-decisions-on-values.md#d1-reply-limit)
 
 #### REQ-STK-002 — Seeker and helper need to know what a task involves and when before committing
 
@@ -753,24 +760,42 @@ nothing.
 
 **Statement**
 
-A student who requested help needs to confirm whether the helper
-completed the agreed task before the exchange is considered complete.
+After the agreed task, the student seeking help needs to record whether
+the help was provided as agreed. Both students need to see the recorded
+outcome.
 
 **Acceptance criteria**
 
-- The requester can indicate whether the agreed task was completed.
-- The requester can indicate when the task was not completed as agreed.
-- The completion status is clear to both students.
+- **Pending confirmation state:** After the agreed task takes place and
+  before an outcome is recorded, the exchange remains open (pending
+  confirmation) and both students can see that confirmation has not yet
+  been submitted.
+- **Recording “Completed as agreed”:** The student seeking help can
+  record the outcome **Completed as agreed**, closing the exchange.
+- **Recording “Not completed as agreed”:** The student seeking help can
+  record the outcome **Not completed as agreed**, closing the exchange.
+- **Shared visibility:** Once submitted, both the student seeking help
+  and the student providing help can see the recorded outcome
+  (**Completed as agreed** or **Not completed as agreed**).
+- **Decoupled from feedback:** Recording the completion outcome does not
+  require submitting feedback; sharing feedback remains optional under
+  \#35 (REQ-STK-025).
 
 **Rationale**
 
-The requester needs to indicate whether the help was provided as agreed.
-This confirmation can support the students in closing the exchange and
-is relevant to rating each other.
+Recording whether voluntary peer help was provided as agreed gives both
+students clear closure on the exchange and builds a reliable completion
+history (validated in Workshop 2 as a key signal for assessing peer
+reliability under REQ-STK-008). Separating mandatory outcome recording
+from optional feedback keeps closure lightweight for voluntary favours.
 
 **Source**
 
-- W-12: How do students agree a task’s scope and timing
+- [Workshop 2 finding on completion history as a reliability
+  signal](https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/wiki/Workshop-2-%E2%80%90-Requirements-Validation#resulting-project-changes)
+- Team decision, 2026-12-16 (value not validated with stakeholders):
+  [Team decisions on values not validated with
+  stakeholders](https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/blob/main/docs/meetings/2026-12-16-team-decisions-on-values.md#d8-task-closure-needs-a-recorded-outcome)
 
 #### REQ-STK-007 — Students new to UPorto need to get everyday help without an existing friend network
 
@@ -943,8 +968,9 @@ availability.
   effort (Constraint, B1, B3)
 - W-08: Requesting help has priority over advertising availability (why
   this is optional)
-- Team decision, 4 Dec 2026 (value not validated with stakeholders):
-  availability is given as weekly slots, each changed on its own
+- Team decision, 2026-12-04 (value not validated with stakeholders):
+  [Team decisions on values not validated with
+  stakeholders](https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/blob/main/docs/meetings/2026-12-16-team-decisions-on-values.md#d3-weekly-availability-slots)
 
 #### REQ-STK-022 — A student providing help needs to find open requests for the kinds of task they are willing to do
 
