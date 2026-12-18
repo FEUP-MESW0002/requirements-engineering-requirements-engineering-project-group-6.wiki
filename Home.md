@@ -1,4 +1,4 @@
-This wiki documents our Requirements Engineering work for the Local Service & Errand Helper Network App: an app that connects University of Porto (UPorto) students who need a hand with everyday tasks with peers who can help.
+This wiki documents our Requirements Engineering work for PeerUP - Local Service & Errand Helper Network App: an app that connects University of Porto (UPorto) students who need a hand with everyday tasks with peers who can help.
 
 ## Team
 
