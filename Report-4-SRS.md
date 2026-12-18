@@ -437,23 +437,26 @@ R11).
 
 #### REQ-SYS-017 — Prevent publication of illegal or inappropriate task requests and offers
 
-**Status:** in-validation ·
+**Status:** approved ·
 [\#37](https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/issues/37)
 
 **Statement**
 
-When a user submits a task request or offer, the system shall check the
-submission against prohibited-content rules and block publication if
-illegal or inappropriate content is detected.
+When a student submits a help request or offer, the system shall check
+it against the prohibited-content rules below and block publication if
+any rule applies.
 
 **Acceptance criteria**
 
-- Submissions are checked against prohibited-content rules before
-  becoming publicly visible.
-- If prohibited content is detected, publication is prevented and the
-  author is notified of the reason.
-- Blocked attempts are logged for community moderation review.
-- Authors can appeal false positives for moderator review.
+- A help request or offer involving the sale of illegal substances is
+  blocked before publication.
+- A help request or offer involving exam solutions for academic
+  misconduct is blocked before publication.
+- An ordinary request or offer for help moving furniture passes these
+  moderation checks when neither rule applies.
+- For each blocked submission, the author is told which rule triggered
+  the block, and the system records the blocked submission and the
+  triggering rule for community moderation review.
 
 **Rationale**
 
@@ -466,6 +469,7 @@ potential misuse for illegal services or academic misconduct (W-07, R8).
   (R8, Obs ~10:03)
 - R8: Filters should prevent illegal or inappropriate activities from
   being requested or offered.
+- Team decision: initial prohibited-content rules.
 
 #### REQ-SYS-019 — Tell the other side straight away when a task is cancelled
 
@@ -583,6 +587,41 @@ the request first. The team decided on 4 Dec to do both.
 - Team decision, 2026-12-04 (value not validated with stakeholders):
   [Team decisions on values not validated with
   stakeholders](https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/blob/main/docs/meetings/2026-12-16-team-decisions-on-values.md#d2-helpers-free-at-the-time-are-listed-first-and-notified)
+
+#### REQ-SYS-029 — Route appeals of blocked submissions to a community moderator
+
+**Status:** approved ·
+[\#292](https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/issues/292)
+
+**Statement**
+
+When a student appeals the decision to block their help request or
+offer, the system shall make the appeal, the blocked submission, and the
+original blocking reason available to a designated community moderator
+for review.
+
+**Acceptance criteria**
+
+- The author of a blocked help request or offer can submit an appeal for
+  that submission.
+- After the appeal is submitted, a designated community moderator can
+  see the appeal, the blocked submission, and the original blocking
+  reason together.
+- The blocked submission stays unpublished when an appeal is submitted.
+
+**Rationale**
+
+A student whose submission may have been blocked in error needs a way to
+ask a moderator to review the decision.
+
+**Source**
+
+- W-07 (R8) supports community moderation.
+- Appeal behavior carried over from \#37 and split out following [Nádia
+  Silva’s internal
+  review](https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/issues/37#issuecomment-7804456362).
+- Team decision: appeals split out of \#37 REQ-SYS-017 during internal
+  review.
 
 ### Performance requirements
 
@@ -707,7 +746,7 @@ availability.
 
 #### REQ-SYS-010 — Each task has a completion status
 
-**Status:** in-validation ·
+**Status:** approved ·
 [\#71](https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/issues/71)
 
 **Statement**
@@ -747,8 +786,11 @@ cancellations ensures accurate reliability records.
 
 **Source**
 
-- [Workshop 2 finding on completion history as a reliability
-  signal](https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/wiki/Workshop-2-%E2%80%90-Requirements-Validation#resulting-project-changes)
+- W-02: For tasks in someone’s home or with their belongings, the seeker
+  needs to be able to judge whether a helper is reliable (damage, theft,
+  safety) (R4, Obs ~09:53)
+- W-03: Reviews, ratings and task history, for both helpers and seekers,
+  to assess reliability (R5, R10, Obs ~10:00)
 - Team decision, 2026-12-16 (value not validated with stakeholders):
   [Team decisions on values not validated with
   stakeholders](https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/blob/main/docs/meetings/2026-12-16-team-decisions-on-values.md#d8-task-closure-needs-a-recorded-outcome)

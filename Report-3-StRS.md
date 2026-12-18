@@ -266,7 +266,7 @@ student community.
 
 #### G-005 — Students can trust peers and interact in a safe, appropriate task environment
 
-**Status:** in-validation ·
+**Status:** approved ·
 [\#15](https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/issues/15)
 
 **Statement**
@@ -538,9 +538,9 @@ or negotiating invalid requests (F-I12-02).
   scope](https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/wiki/Workshop-1-%E2%80%90-Requirements-Elicitation#workshop-scope):
   In scope (everyday errands); Out of scope (tutoring)
 
-#### REQ-STK-009 — Students need a safe and appropriate task environment free from harmful or illegal content
+#### REQ-STK-009 — Students need to browse help listings without seeing prohibited content and report suspected violations
 
-**Status:** in-validation ·
+**Status:** approved ·
 [\#76](https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/issues/76)
 
 **Statement**
@@ -755,7 +755,7 @@ nothing.
 
 #### REQ-STK-005 — Students need to confirm the agreed help was completed
 
-**Status:** in-validation ·
+**Status:** approved ·
 [\#67](https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/issues/67)
 
 **Statement**
@@ -791,8 +791,11 @@ from optional feedback keeps closure lightweight for voluntary favours.
 
 **Source**
 
-- [Workshop 2 finding on completion history as a reliability
-  signal](https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/wiki/Workshop-2-%E2%80%90-Requirements-Validation#resulting-project-changes)
+- W-02: For tasks in someone’s home or with their belongings, the seeker
+  needs to be able to judge whether a helper is reliable (damage, theft,
+  safety) (R4, Obs ~09:53)
+- W-03: Reviews, ratings and task history, for both helpers and seekers,
+  to assess reliability (R5, R10, Obs ~10:00)
 - Team decision, 2026-12-16 (value not validated with stakeholders):
   [Team decisions on values not validated with
   stakeholders](https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/blob/main/docs/meetings/2026-12-16-team-decisions-on-values.md#d8-task-closure-needs-a-recorded-outcome)
@@ -830,7 +833,7 @@ F-I3-04).
 
 #### REQ-STK-008 — Students need to assess a peer’s reliability before committing to a task
 
-**Status:** in-validation ·
+**Status:** approved ·
 [\#75](https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/issues/75)
 
 **Statement**
@@ -843,8 +846,6 @@ or belongings.
 
 - Seekers and helpers can inspect relevant reliability information about
   a peer before accepting a task.
-- Peers can share feedback after completing a task, while respecting the
-  agreed rules for unpaid favours (W-04).
 
 **Rationale**
 
@@ -1070,7 +1071,7 @@ tell these requests apart from the rest.
 
 #### REQ-STK-025 — Students need to share optional feedback after completing a task
 
-**Status:** in-validation ·
+**Status:** approved ·
 [\#35](https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/issues/35)
 
 **Statement**
@@ -1102,7 +1103,7 @@ uncomfortable (W-04, R10).
 
 #### REQ-STK-026 — Students need to report inappropriate or out-of-scope content
 
-**Status:** in-validation ·
+**Status:** approved ·
 [\#38](https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/issues/38)
 
 **Statement**
@@ -1133,7 +1134,7 @@ and commercial promotion.
 
 #### REQ-STK-027 — Students need to review a peer’s past task history and feedback
 
-**Status:** in-validation ·
+**Status:** approved ·
 [\#17](https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/issues/17)
 
 **Statement**
@@ -1300,7 +1301,7 @@ No response
 
 #### SCN-005 — Students assess peer reliability and share feedback after a task
 
-**Status:** in-validation ·
+**Status:** approved ·
 [\#18](https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/issues/18)
 
 **Narrative**
@@ -1331,14 +1332,14 @@ the rating.
 **Source**
 
 - Goal: \#147 G-007
-- Stakeholder requirement: \#75 REQ-STK-008
-- System requirements: \#17 REQ-SYS-015, \#35 REQ-SYS-016
+- Stakeholder requirements: \#75 REQ-STK-008, \#17 REQ-STK-027, \#35
+  REQ-STK-025
 - Source: W-02, W-03, W-04, R4, R5, R10
 - Replaces the step-by-step scenario \#36 SCN-102
 
 #### SCN-006 — Student attempts to post a prohibited task and is blocked
 
-**Status:** in-validation ·
+**Status:** approved ·
 [\#39](https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/issues/39)
 
 **Narrative**
@@ -1366,8 +1367,8 @@ review.
 **Source**
 
 - Goal: \#148 G-008
-- Stakeholder requirement: \#76 REQ-STK-009
-- System requirements: \#37 REQ-SYS-017, \#38 REQ-SYS-018
+- Stakeholder requirements: \#76 REQ-STK-009, \#38 REQ-STK-026
+- System requirements: \#37 REQ-SYS-017
 - Source: W-07, R8
 
 #### SCN-007 — A student providing help cancels the night before and the system reopens the help request
