@@ -9,17 +9,25 @@ Group 6:
 - Pedro Monteiro - up202307242@up.pt
 - Nádia Silva - up202305685@up.pt
 
-## Pages
+## Final report
 
-- [Goals](Goals): the goal tree and an index of every goal.
-- [Requirements](Requirements): stakeholder and system requirements, grouped by goal.
-- [Scenarios](Scenarios): main, exception and misuse scenarios, grouped by goal.
+The final deliverable is the report, structured after ISO/IEC/IEEE 29148:2018. Its pages are generated from the GitHub issues, so they always match them.
+
+- [Contents](Report-0-Contents)
+- [Introduction](Report-1-Introduction)
+- [Process](Report-2-Process): how we elicited, documented, validated and managed the requirements.
+- [Part I: Stakeholder Requirements Specification (StRS)](Report-3-StRS): goals, stakeholder requirements and scenarios.
+- [Part II: Software Requirements Specification (SRS)](Report-4-SRS): software and quality requirements.
+- [Appendices](Report-5-Appendices): traceability matrix and interview records.
+
+## Workshops
+
 - [Workshop 1 ‐ Requirements Elicitation](Workshop-1-‐-Requirements-Elicitation)
 - [Workshop 2 ‐ Requirements Validation](Workshop-2-‐-Requirements-Validation)
 
 ## How we manage requirements
 
-- **The issues are the source of truth.** Every goal, requirement and scenario is a GitHub issue. These wiki pages index the issues and link to them; when a page and an issue disagree, the issue wins.
+- **The issues are the source of truth.** Every goal, requirement and scenario is a GitHub issue. The report pages are generated from them; when a page and an issue disagree, the issue wins.
 - **IDs.** `G-xxx` for goals, `REQ-STK-xxx` for stakeholder requirements, `REQ-SYS-xxx` for system requirements, `REQ-QLT-xxx` for quality requirements, and `SCN-xxx` for scenarios. The ID is the start of the issue title and never changes.
 - **Hierarchy.** Sub-issues give the traceability: a goal is refined by stakeholder requirements, each stakeholder requirement by system requirements, and scenarios sit under the goal they satisfy.
 - **Labels.** `type:*` (goal, req-stakeholder, req-system, req-quality, scenario…), `status:*` (proposed, analyzed, in-validation, approved, rejected), `area:*` and `priority:*`.
