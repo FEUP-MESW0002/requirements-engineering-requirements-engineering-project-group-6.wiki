@@ -231,6 +231,14 @@ REQ-SYS-027 within the notification delay limit of the event that
 triggers it, in at least 95% of cases. The notification delay limit is 1
 minute.
 
+**<a
+href="https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/issues/322"
+id="req-qlt-027">REQ-QLT-027</a>** The system shall support the review
+and recording of a moderation decision by a designated community
+moderator for each reported request, offer or review within the
+moderation time limit of its report submission. The moderation time
+limit is 24 hours.
+
 ### Usability requirements
 
 **<a
@@ -288,6 +296,20 @@ href="https://github.com/FEUP-MESW0002/requirements-engineering-requirements-eng
 id="req-qlt-024">REQ-QLT-024</a>** The system shall end a person’s
 access to platform actions once UPorto records that the person’s
 enrolment at the University of Porto (UPorto) has ended.
+
+**<a
+href="https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/issues/323"
+id="req-qlt-025">REQ-QLT-025</a>** The system shall restrict access to a
+student’s task history and feedback to authenticated students currently
+enrolled at UPorto, without disclosing personal contact details or home
+addresses through that information.
+
+**<a
+href="https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/issues/324"
+id="req-qlt-026">REQ-QLT-026</a>** The system shall accept feedback
+about a task recorded as **Completed as agreed** only from its two
+participating students, allowing each participant to submit feedback
+about the other participant at most once per task.
 
 **<a
 href="https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/issues/196"
