@@ -18,7 +18,7 @@ last, under “—”.
 |  |  | [REQ-STK-020](Report-3-StRS#req-stk-020) | [REQ-SYS-004](Report-4-SRS#req-sys-004) | REQ-STK-020: role-played, open question; REQ-SYS-004: role-played, open question |
 |  |  | [REQ-STK-021](Report-3-StRS#req-stk-021) | [REQ-SYS-006](Report-4-SRS#req-sys-006) | REQ-STK-021: role-played, stated; value: team; REQ-SYS-006: role-played, stated; value: team |
 | [G-004](Report-3-StRS#g-004), refines [G-001](Report-3-StRS#g-001) |  |  |  | G-004: role-played, open question |
-| [G-005](Report-3-StRS#g-005) |  | [REQ-STK-011](Report-3-StRS#req-stk-011) | [REQ-SYS-025](Report-4-SRS#req-sys-025), [REQ-SYS-028](Report-4-SRS#req-sys-028) | G-005: role-played, stated; REQ-STK-011: role-played, stated; REQ-SYS-025: team, assumption; REQ-SYS-028: role-played, stated; value: team |
+| [G-005](Report-3-StRS#g-005) |  | [REQ-STK-011](Report-3-StRS#req-stk-011) | [REQ-QLT-024](Report-4-SRS#req-qlt-024), [REQ-SYS-025](Report-4-SRS#req-sys-025), [REQ-SYS-028](Report-4-SRS#req-sys-028) | G-005: role-played, stated; REQ-STK-011: role-played, stated; REQ-QLT-024: AI-simulated, stated; value: team; REQ-SYS-025: role-played, stated; value: team; REQ-SYS-028: role-played, stated; value: team |
 | [G-006](Report-3-StRS#g-006), refines [G-001](Report-3-StRS#g-001) | [SCN-008](Report-3-StRS#scn-008) | [REQ-STK-002](Report-3-StRS#req-stk-002) | [REQ-QLT-023](Report-4-SRS#req-qlt-023), [REQ-SYS-002](Report-4-SRS#req-sys-002), [REQ-SYS-005](Report-4-SRS#req-sys-005) | G-006: AI-simulated, stated; value: team; SCN-008: AI-simulated, stated; REQ-STK-002: AI-simulated, stated; REQ-QLT-023: role-played, stated; value: team; REQ-SYS-002: AI-simulated, stated; REQ-SYS-005: AI-simulated, stated; value: team |
 | [G-007](Report-3-StRS#g-007), refines [G-001](Report-3-StRS#g-001) | [SCN-005](Report-3-StRS#scn-005) | [REQ-STK-005](Report-3-StRS#req-stk-005) | [REQ-SYS-010](Report-4-SRS#req-sys-010) | G-007: role-played, stated; SCN-005: role-played, stated; REQ-STK-005: role-played, stated; value: team; REQ-SYS-010: role-played, stated; value: team |
 |  |  | [REQ-STK-008](Report-3-StRS#req-stk-008) |  | REQ-STK-008: role-played, stated |
@@ -31,6 +31,7 @@ last, under “—”.
 | [G-011](Report-3-StRS#g-011), refines [G-004](Report-3-StRS#g-004) | [SCN-010](Report-3-StRS#scn-010) | [REQ-STK-007](Report-3-StRS#req-stk-007) | [REQ-SYS-023](Report-4-SRS#req-sys-023) | G-011: role-played, open question; SCN-010: role-played, stated; REQ-STK-007: role-played, open question; REQ-SYS-023: role-played, open question |
 |  |  | [REQ-STK-023](Report-3-StRS#req-stk-023) | [REQ-SYS-012](Report-4-SRS#req-sys-012) | REQ-STK-023: role-played, open question; REQ-SYS-012: real, assumption |
 |  |  | [REQ-STK-024](Report-3-StRS#req-stk-024) | [REQ-SYS-014](Report-4-SRS#req-sys-014) | REQ-STK-024: role-played, open question; REQ-SYS-014: role-played, open question |
+| — |  | — | [REQ-SYS-030](Report-4-SRS#req-sys-030) | REQ-SYS-030: team, assumption; value: team |
 
 Each item’s **Evidence** is written `ID: origin, certainty`, graded from
 where each ID its Source cites is defined ([ADR
@@ -69,7 +70,7 @@ the need, but the team chose the value.
 
 Workshop IDs (R, W and Obs) are graded against the workshop wiki page at
 commit
-[`fb678cb`](https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/wiki/Workshop-1-%E2%80%90-Requirements-Elicitation/fb678cb8a7a3301018dbcbd5a3f78898ccd12b77).
+[`4f23c5f`](https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/wiki/Workshop-1-%E2%80%90-Requirements-Elicitation/4f23c5fed3894e5a3b75313066cdaecc1609e187).
 
 ## Interview records
 

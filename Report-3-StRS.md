@@ -228,7 +228,8 @@ the platform was not elicited.
   sign-on rather than keeping its own accounts (`REQ-SYS-025`).
 - **Organization data:** a student’s enrolment status comes from UPorto,
   and the platform must follow it, so that access ends when enrolment
-  ends (`REQ-SYS-028`). No other shared data was identified.
+  ends (`REQ-SYS-028`, `REQ-QLT-024`). No other shared data was
+  identified.
 
 ## System operational requirements
 

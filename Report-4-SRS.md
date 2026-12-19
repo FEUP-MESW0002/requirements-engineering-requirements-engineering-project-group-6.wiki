@@ -46,11 +46,11 @@ specification allocates requirements to it.
 
 It depends on two UPorto services: the single sign-on, through which
 every user signs in (`REQ-SYS-025`), and the record of who is currently
-enrolled (`REQ-SYS-028`). It notifies students of new requests, offers,
-changes and cancellations; the channel for those notifications is not
-yet specified. The user, hardware and communications interfaces, the
-memory limits and the site adaptation are not yet specified, and no
-interface requirement exists yet.
+enrolled (`REQ-SYS-028`, `REQ-QLT-024`). It notifies students of new
+requests, offers, changes and cancellations; the channel for those
+notifications is not yet specified. The user, hardware and
+communications interfaces, the memory limits and the site adaptation are
+not yet specified, and no interface requirement exists yet.
 
 #### Product functions
 
@@ -265,6 +265,12 @@ id="req-sys-023">REQ-SYS-023</a>** The system shall store a “New to
 UPorto” indicator for each student, off by default, that only that
 student can switch on or off.
 
+**<a
+href="https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/issues/320"
+id="req-sys-030">REQ-SYS-030</a>** The system shall exclude user
+passwords and password hashes from the information it places in its
+database.
+
 ### Design constraints
 
 ### Standards compliance
@@ -278,17 +284,22 @@ student can switch on or off.
 #### Security
 
 **<a
+href="https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/issues/321"
+id="req-qlt-024">REQ-QLT-024</a>** The system shall end a person’s
+access to platform actions once UPorto records that the person’s
+enrolment at the University of Porto (UPorto) has ended.
+
+**<a
 href="https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/issues/196"
-id="req-sys-025">REQ-SYS-025</a>** The system shall authenticate all
-users — students, community moderators, and administrators — exclusively
-via University of Porto (UPorto) single sign-on, and shall not store or
-verify local passwords.
+id="req-sys-025">REQ-SYS-025</a>** The system shall authenticate each
+user, in each role (student, community moderator and administrator),
+only through University of Porto (UPorto) single sign-on.
 
 **<a
 href="https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/issues/115"
-id="req-sys-028">REQ-SYS-028</a>** The system shall allow only people
-currently enrolled at the University of Porto (UPorto) to take part, and
-shall stop a person from taking part once they are no longer enrolled.
+id="req-sys-028">REQ-SYS-028</a>** The system shall grant a person
+access to platform actions at sign-in only when UPorto records the
+person as currently enrolled at the University of Porto (UPorto).
 
 #### Maintainability
 
