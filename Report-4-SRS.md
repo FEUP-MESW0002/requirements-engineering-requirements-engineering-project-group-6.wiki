@@ -171,9 +171,8 @@ category.
 
 **<a
 href="https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/issues/24"
-id="req-sys-012">REQ-SYS-012</a>** The system shall store each
-student-association support initiative with an “active” flag set by a
-platform maintainer, and shall show students only the initiatives marked
+id="req-sys-012">REQ-SYS-012</a>** The system shall show students only
+the student-association support initiatives that a moderator has marked
 as active.
 
 **<a
@@ -248,6 +247,26 @@ platform before shall be able to publish a help request with its task
 description, time window and estimated duration within the publishing
 time limit, and at least 9 out of 10 such students shall succeed. The
 publishing time limit is 2 minutes.
+
+**<a
+href="https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/issues/327"
+id="req-qlt-028">REQ-QLT-028</a>** The system shall provide every core
+journey in both Portuguese and English. The core journeys are publishing
+a help request, finding a help request and offering help, accepting an
+offer, and finding an active support initiative.
+
+**<a
+href="https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/issues/328"
+id="req-qlt-029">REQ-QLT-029</a>** The system shall enable at least 9
+out of 10 students to tell which everyday-help category a task belongs
+to, or that the task is excluded from the platform.
+
+**<a
+href="https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/issues/329"
+id="req-qlt-030">REQ-QLT-030</a>** The system shall enable at least 9
+out of 10 students new to UPorto to find an active student-association
+support initiative within the initiative search time limit, without
+help. The initiative search time limit is 1 minute.
 
 ### Interface requirements
 

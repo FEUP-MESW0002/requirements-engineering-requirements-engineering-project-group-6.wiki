@@ -274,9 +274,10 @@ request.
 
 **<a
 href="https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/issues/76"
-id="req-stk-009">REQ-STK-009</a>** A student using the platform needs
-task requests, offers, and interactions to remain legal, safe, and
-appropriate for the UPorto student community.
+id="req-stk-009">REQ-STK-009</a>** A student needs to browse help
+requests and offers without seeing listings that violate the platform’s
+prohibited-content rules, and to be able to report listings they believe
+violate those rules.
 
 **<a
 href="https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/issues/114"
