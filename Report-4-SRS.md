@@ -48,9 +48,37 @@ It depends on two UPorto services: the single sign-on, through which
 every user signs in (`REQ-SYS-025`), and the record of who is currently
 enrolled (`REQ-SYS-028`, `REQ-QLT-024`). It notifies students of new
 requests, offers, changes and cancellations; the channel for those
-notifications is not yet specified. The user, hardware and
-communications interfaces, the memory limits and the site adaptation are
-not yet specified, and no interface requirement exists yet.
+notifications is not yet specified. The hardware and communications
+interfaces, the memory limits and the site adaptation are not yet
+specified, and no interface requirement exists yet.
+
+**User interfaces.** Students and moderators use the platform through
+web pages in a browser, mostly on their phones. A student signs in on
+UPorto’s single sign-on page and then uses the platform’s pages to
+publish help requests, browse and filter open help requests, offer help,
+agree, cancel and confirm tasks, and leave feedback. Moderators use
+pages for blocked and reported content. The pages follow one set of
+rules for how they are built and operated: WCAG 2.1 Level AA, which a
+usability requirement makes binding (`REQ-QLT-036`). The core journeys
+are offered in Portuguese and English (`REQ-QLT-028`). The layout and
+visual style of the pages are not yet specified.
+
+**Software interfaces.** The platform needs no software on the student’s
+device other than a web browser. It requires the following software
+products, with no mnemonic or specification number:
+
+| Name              | Version                            | Source |
+|-------------------|------------------------------------|--------|
+| Safari on iOS     | current and previous major version | Apple  |
+| Chrome on Android | current and previous major version | Google |
+
+29148 notes that it is “rarely feasible to require a specific version”
+of such software ([ISO/IEC/IEEE 2018, sec. 9.6.4](#ref-iso29148),
+p. 69), so versions are counted back from the current one. Each browser
+displays the platform’s pages and passes the student’s input back to the
+platform. The interface is web content (HTML, CSS and JavaScript) as
+each browser’s maker documents it. A portability requirement makes the
+browsers binding (`REQ-QLT-035`).
 
 #### Product functions
 
@@ -268,6 +296,11 @@ out of 10 students new to UPorto to find an active student-association
 support initiative within the initiative search time limit, without
 help. The initiative search time limit is 1 minute.
 
+**<a
+href="https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/issues/336"
+id="req-qlt-036">REQ-QLT-036</a>** The system shall meet every Level A
+and Level AA success criterion of WCAG 2.1 on every page.
+
 ### Interface requirements
 
 ### Logical database requirements
@@ -308,6 +341,37 @@ database.
 
 #### Service availability
 
+**<a
+href="https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/issues/331"
+id="req-qlt-031">REQ-QLT-031</a>** During the UPorto academic term, the
+system shall be available for at least the service availability target
+in each calendar month.
+
+The system is available in a minute when a student can sign in, publish
+a help request, and another student can find it among the open help
+requests and offer to help, during that minute. The service availability
+target is 99% of the minutes in each calendar month of the term.
+
+**<a
+href="https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/issues/332"
+id="req-qlt-032">REQ-QLT-032</a>** During the UPorto academic term, the
+system shall back up all stored data at least once every checkpoint
+interval. The checkpoint interval is 24 hours.
+
+**<a
+href="https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/issues/333"
+id="req-qlt-033">REQ-QLT-033</a>** After a failure that loses the
+running system or its stored data during the UPorto academic term, the
+system shall be restored from the latest backup and be available again
+within the recovery time limit. The recovery time limit is 4 hours.
+
+**<a
+href="https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/issues/334"
+id="req-qlt-034">REQ-QLT-034</a>** When a process of the system fails
+during the UPorto academic term, the system shall restart it without
+manual action and be available again within the restart time limit. The
+restart time limit is 5 minutes.
+
 #### Security
 
 **<a
@@ -345,6 +409,21 @@ person as currently enrolled at the University of Porto (UPorto).
 #### Maintainability
 
 #### Portability
+
+**<a
+href="https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/issues/335"
+id="req-qlt-035">REQ-QLT-035</a>** The system shall provide every
+function to a student using any of the supported mobile browsers, on a
+screen 360 CSS pixels wide. The supported mobile browsers are:
+
+| Name              | Version                            | Source |
+|-------------------|------------------------------------|--------|
+| Safari on iOS     | current and previous major version | Apple  |
+| Chrome on Android | current and previous major version | Google |
+
+Each browser shows the platform’s pages to the student and passes the
+student’s input back; the interface is the web content (HTML, CSS and
+JavaScript) the browser implements, as its maker documents it.
 
 #### Other attributes
 

@@ -11,8 +11,8 @@ last, under “—”.
 
 | Goal | Scenarios | Stakeholder requirement | System and quality requirements | Evidence |
 |----|----|----|----|----|
-| [G-001](Report-3-StRS#g-001) |  |  |  | G-001: real, stated |
-| [G-003](Report-3-StRS#g-003), refines [G-001](Report-3-StRS#g-001) | [SCN-001](Report-3-StRS#scn-001), [SCN-007](Report-3-StRS#scn-007), [SCN-009](Report-3-StRS#scn-009) | [REQ-STK-001](Report-3-StRS#req-stk-001) | [REQ-QLT-022](Report-4-SRS#req-qlt-022), [REQ-SYS-001](Report-4-SRS#req-sys-001) | G-003: role-played, open question; value: team; SCN-001: role-played, open question; SCN-007: AI-simulated, stated; SCN-009: AI-simulated, stated; REQ-STK-001: role-played, open question; value: team; REQ-QLT-022: role-played, open question; value: team; REQ-SYS-001: role-played, open question; value: team |
+| [G-001](Report-3-StRS#g-001) |  | — | [REQ-QLT-035](Report-4-SRS#req-qlt-035), [REQ-QLT-036](Report-4-SRS#req-qlt-036) | G-001: real, stated; REQ-QLT-035: team, assumption; value: team; REQ-QLT-036: team, assumption |
+| [G-003](Report-3-StRS#g-003), refines [G-001](Report-3-StRS#g-001) | [SCN-001](Report-3-StRS#scn-001), [SCN-007](Report-3-StRS#scn-007), [SCN-009](Report-3-StRS#scn-009) | [REQ-STK-001](Report-3-StRS#req-stk-001) | [REQ-QLT-022](Report-4-SRS#req-qlt-022), [REQ-QLT-031](Report-4-SRS#req-qlt-031), [REQ-SYS-001](Report-4-SRS#req-sys-001) | G-003: role-played, open question; value: team; SCN-001: role-played, open question; SCN-007: AI-simulated, stated; SCN-009: AI-simulated, stated; REQ-STK-001: role-played, open question; value: team; REQ-QLT-022: role-played, open question; value: team; REQ-QLT-031: team, assumption; value: team; REQ-SYS-001: role-played, open question; value: team |
 |  |  | [REQ-STK-003](Report-3-StRS#req-stk-003) | [REQ-SYS-003](Report-4-SRS#req-sys-003), [REQ-SYS-027](Report-4-SRS#req-sys-027) | REQ-STK-003: role-played, open question; REQ-SYS-003: role-played, stated; value: team; REQ-SYS-027: role-played, open question; value: team |
 |  |  | [REQ-STK-010](Report-3-StRS#req-stk-010) | [REQ-SYS-019](Report-4-SRS#req-sys-019), [REQ-SYS-020](Report-4-SRS#req-sys-020) | REQ-STK-010: AI-simulated, stated; REQ-SYS-019: AI-simulated, stated; REQ-SYS-020: AI-simulated, stated |
 |  |  | [REQ-STK-020](Report-3-StRS#req-stk-020) | [REQ-SYS-004](Report-4-SRS#req-sys-004) | REQ-STK-020: role-played, open question; REQ-SYS-004: role-played, open question |
@@ -31,7 +31,7 @@ last, under “—”.
 | [G-011](Report-3-StRS#g-011), refines [G-004](Report-3-StRS#g-004) | [SCN-010](Report-3-StRS#scn-010) | [REQ-STK-007](Report-3-StRS#req-stk-007) | [REQ-QLT-028](Report-4-SRS#req-qlt-028), [REQ-SYS-023](Report-4-SRS#req-sys-023) | G-011: role-played, open question; SCN-010: role-played, stated; REQ-STK-007: role-played, open question; REQ-QLT-028: role-played, open question; value: team; REQ-SYS-023: role-played, open question |
 |  |  | [REQ-STK-023](Report-3-StRS#req-stk-023) | [REQ-QLT-030](Report-4-SRS#req-qlt-030), [REQ-SYS-012](Report-4-SRS#req-sys-012) | REQ-STK-023: role-played, open question; REQ-QLT-030: role-played, open question; value: team; REQ-SYS-012: real, assumption |
 |  |  | [REQ-STK-024](Report-3-StRS#req-stk-024) | [REQ-SYS-014](Report-4-SRS#req-sys-014) | REQ-STK-024: role-played, open question; REQ-SYS-014: role-played, open question |
-| — |  | — | [REQ-SYS-030](Report-4-SRS#req-sys-030) | REQ-SYS-030: team, assumption; value: team |
+| — |  | — | [REQ-QLT-032](Report-4-SRS#req-qlt-032), [REQ-QLT-033](Report-4-SRS#req-qlt-033), [REQ-QLT-034](Report-4-SRS#req-qlt-034), [REQ-SYS-030](Report-4-SRS#req-sys-030) | REQ-QLT-032: team, assumption; value: team; REQ-QLT-033: team, assumption; value: team; REQ-QLT-034: team, assumption; value: team; REQ-SYS-030: team, assumption; value: team |
 
 Each item’s **Evidence** is written `ID: origin, certainty`, graded from
 where each ID its Source cites is defined ([ADR
@@ -70,7 +70,7 @@ the need, but the team chose the value.
 
 Workshop IDs (R, W and Obs) are graded against the workshop wiki page at
 commit
-[`a58a620`](https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/wiki/Workshop-1-%E2%80%90-Requirements-Elicitation/a58a620371ea38826e611d632a21908748e46efe).
+[`9028cab`](https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/wiki/Workshop-1-%E2%80%90-Requirements-Elicitation/9028cab4187213ed2219c0d0778678323a1c21c9).
 
 ## Interview records
 
