@@ -70,7 +70,7 @@ the need, but the team chose the value.
 
 Workshop IDs (R, W and Obs) are graded against the workshop wiki page at
 commit
-[`9028cab`](https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/wiki/Workshop-1-%E2%80%90-Requirements-Elicitation/9028cab4187213ed2219c0d0778678323a1c21c9).
+[`b92e94c`](https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/wiki/Workshop-1-%E2%80%90-Requirements-Elicitation/b92e94c5d4289c0b171ccf9f4c466917f7f618f1).
 
 ## Interview records
 
