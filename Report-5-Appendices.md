@@ -12,11 +12,12 @@ last, under “—”.
 | Goal | Scenarios | Stakeholder requirement | System and quality requirements | Evidence |
 |----|----|----|----|----|
 | [G-001](Report-3-StRS#g-001) |  | — | [REQ-QLT-035](Report-4-SRS#req-qlt-035), [REQ-QLT-036](Report-4-SRS#req-qlt-036) | G-001: real, stated; REQ-QLT-035: team, assumption; value: team; REQ-QLT-036: team, assumption |
-| [G-003](Report-3-StRS#g-003), refines [G-001](Report-3-StRS#g-001) | [SCN-001](Report-3-StRS#scn-001), [SCN-007](Report-3-StRS#scn-007), [SCN-009](Report-3-StRS#scn-009) | [REQ-STK-001](Report-3-StRS#req-stk-001) | [REQ-QLT-022](Report-4-SRS#req-qlt-022), [REQ-QLT-031](Report-4-SRS#req-qlt-031), [REQ-SYS-001](Report-4-SRS#req-sys-001) | G-003: role-played, open question; value: team; SCN-001: role-played, open question; SCN-007: AI-simulated, stated; SCN-009: AI-simulated, stated; REQ-STK-001: role-played, open question; value: team; REQ-QLT-022: role-played, open question; value: team; REQ-QLT-031: team, assumption; value: team; REQ-SYS-001: role-played, open question; value: team |
+| [G-003](Report-3-StRS#g-003), refines [G-001](Report-3-StRS#g-001) | [SCN-001](Report-3-StRS#scn-001), [SCN-007](Report-3-StRS#scn-007), [SCN-009](Report-3-StRS#scn-009) | [REQ-STK-001](Report-3-StRS#req-stk-001) | [REQ-QLT-022](Report-4-SRS#req-qlt-022), [REQ-QLT-031](Report-4-SRS#req-qlt-031), [REQ-SYS-001](Report-4-SRS#req-sys-001), [REQ-SYS-032](Report-4-SRS#req-sys-032) | G-003: role-played, open question; value: team; SCN-001: role-played, open question; SCN-007: AI-simulated, stated; SCN-009: AI-simulated, stated; REQ-STK-001: role-played, open question; value: team; REQ-QLT-022: role-played, open question; value: team; REQ-QLT-031: team, assumption; value: team; REQ-SYS-001: role-played, open question; value: team; REQ-SYS-032: role-played, open question |
 |  |  | [REQ-STK-003](Report-3-StRS#req-stk-003) | [REQ-SYS-003](Report-4-SRS#req-sys-003), [REQ-SYS-027](Report-4-SRS#req-sys-027) | REQ-STK-003: role-played, open question; REQ-SYS-003: role-played, stated; value: team; REQ-SYS-027: role-played, open question; value: team |
 |  |  | [REQ-STK-010](Report-3-StRS#req-stk-010) | [REQ-SYS-019](Report-4-SRS#req-sys-019), [REQ-SYS-020](Report-4-SRS#req-sys-020) | REQ-STK-010: AI-simulated, stated; REQ-SYS-019: AI-simulated, stated; REQ-SYS-020: AI-simulated, stated |
 |  |  | [REQ-STK-020](Report-3-StRS#req-stk-020) | [REQ-SYS-004](Report-4-SRS#req-sys-004) | REQ-STK-020: role-played, open question; REQ-SYS-004: role-played, open question |
 |  |  | [REQ-STK-021](Report-3-StRS#req-stk-021) | [REQ-SYS-006](Report-4-SRS#req-sys-006) | REQ-STK-021: role-played, stated; value: team; REQ-SYS-006: role-played, stated; value: team |
+|  |  | [REQ-STK-028](Report-3-StRS#req-stk-028) | [REQ-SYS-031](Report-4-SRS#req-sys-031) | REQ-STK-028: team, assumption; REQ-SYS-031: team, assumption |
 | [G-004](Report-3-StRS#g-004), refines [G-001](Report-3-StRS#g-001) |  |  |  | G-004: role-played, open question |
 | [G-005](Report-3-StRS#g-005), refines [G-001](Report-3-StRS#g-001) |  | [REQ-STK-011](Report-3-StRS#req-stk-011) | [REQ-QLT-024](Report-4-SRS#req-qlt-024), [REQ-SYS-025](Report-4-SRS#req-sys-025), [REQ-SYS-028](Report-4-SRS#req-sys-028) | G-005: role-played, stated; REQ-STK-011: role-played, stated; REQ-QLT-024: AI-simulated, stated; value: team; REQ-SYS-025: role-played, stated; value: team; REQ-SYS-028: role-played, stated; value: team |
 | [G-006](Report-3-StRS#g-006), refines [G-001](Report-3-StRS#g-001) | [SCN-008](Report-3-StRS#scn-008) | [REQ-STK-002](Report-3-StRS#req-stk-002) | [REQ-QLT-023](Report-4-SRS#req-qlt-023), [REQ-SYS-002](Report-4-SRS#req-sys-002), [REQ-SYS-005](Report-4-SRS#req-sys-005) | G-006: AI-simulated, stated; value: team; SCN-008: AI-simulated, stated; REQ-STK-002: AI-simulated, stated; REQ-QLT-023: role-played, stated; value: team; REQ-SYS-002: AI-simulated, stated; REQ-SYS-005: AI-simulated, stated; value: team |
@@ -70,7 +71,59 @@ the need, but the team chose the value.
 
 Workshop IDs (R, W and Obs) are graded against the workshop wiki page at
 commit
-[`6059f5b`](https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/wiki/Workshop-1-%E2%80%90-Requirements-Elicitation/6059f5ba76cd8d43520ec403b2819acc694a00a6).
+[`aed9ef7`](https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/wiki/Workshop-1-%E2%80%90-Requirements-Elicitation/aed9ef75dea911aec03f117aaf349a5b1a1a23d0).
+
+## Process and use of AI
+
+### Process followed
+
+We first framed the problem and wrote down our beliefs about it. We then
+ran three interviews with simulated stakeholders and synthesised their
+findings. An elicitation workshop followed, with fellow students playing
+our stakeholders. From the findings, each member wrote the goals,
+stakeholder requirements, scenarios and software requirements of one
+area as GitHub issues. A validation workshop accepted, changed or
+rejected the main goals and stakeholder requirements. We later wrote
+some new requirements, and reworded a few existing ones, in ISO/IEC/IEEE
+29148 terms. Each requirement needs approval in an internal review
+against the Definition of Ready, in which each member reviews another
+member’s area. The review of the availability and task-agreement area is
+still under way. The [Process](Report-2-Process#process) chapter gives the details.
+
+### Use of AI
+
+| Step | Tool | What the AI did |
+|----|----|----|
+| Interviews I1 and I2 | ChatGPT | Played the simulated stakeholders, following setup prompts written by the team. |
+| Interview I3 | AI agents | One agent asked the questions from our interview plan and another filled in the observer’s record. |
+| Workshops 1 and 2 | None | The stakeholders were fellow students, and the team ran and recorded the sessions. |
+| Writing goals, requirements and scenarios | Claude | Drafted goals, requirements and scenarios from the elicitation findings, using project skills that follow the team’s templates, Pohl’s rules and ISO/IEC/IEEE 29148. |
+| Checking requirements | Claude | Checked artefacts for quality, consistency and traceability, and compared them with the Definition of Ready to prepare the internal reviews. |
+| Report | Claude | Drafted the prose sections and wrote the scripts that build the report from the issues, publish it to the wiki and produce the PDF. |
+| Repository documentation | Claude | Drafted the README, the glossary, the architecture decision records and the records of design discussions. |
+
+How we controlled the AI output:
+
+- Every AI draft was reviewed and edited by a team member before it
+  became an issue or entered the report.
+- A requirement is approved only by a team member other than its author,
+  against the Definition of Ready. The 14 requirements of the
+  availability and task-agreement area are still in validation.
+- The report build fails if a requirement cites an elicitation ID that
+  is not defined, so the sources the AI cited can be traced.
+- Answers from the AI-simulated interviews are treated as hypotheses,
+  not evidence, and the traceability matrix grades them as
+  “AI-simulated”.
+
+## Tasks and contributions
+
+| Member | Tasks and responsibilities | Contribution |
+|----|----|----|
+| João Cordeiro | Observer in Workshop 1. Availability and task-agreement area: G-003, G-006, SCN-001, SCN-008, and the stakeholder, software and quality requirements of both goals except those on cancellation and service availability. Internal review of the needs area. Record of the team decisions on requirement values. README, labels, wiki home page and final presentation. | 20% |
+| Alef Keuffer | Requirements analyst in Workshop 1. Cancellation, enrolment and access area: REQ-STK-010 and REQ-STK-011, the requirements derived from them, and SCN-007 and SCN-009. Goals G-007 and G-008, split from G-005. Quality requirements for service availability, accessibility and mobile browsers. Report structure and the scripts that generate it and publish it to the wiki. AI skills used to write and check requirements. Splitting and rewording the sign-in and enrolment requirements in ISO/IEC/IEEE 29148 terms. Internal review of the availability area (in progress). | 20% |
+| Daniel Marques | Recorder in Workshop 1. Compensation area (G-002 and REQ-STK-004, rejected at Workshop 2) and task completion (REQ-STK-005, REQ-SYS-010). Workshop roles and agenda, and the Workshop 2 record and results. Wiki pages of both workshops, and first project presentation. Internal review of the cancellation, enrolment and access area. | 20% |
+| Pedro Monteiro | Facilitator in Workshop 1 and author of its agenda. Trust and moderation area: G-005, SCN-005, SCN-006, and the requirements under its sub-goals G-007 and G-008 except REQ-STK-005 and REQ-SYS-010. Issue templates. Internal review of Daniel’s requirements. | 20% |
+| Nádia Silva | Recorder in Workshop 1. Needs area: G-004, G-010, G-011, their stakeholder, software and quality requirements, and SCN-004 and SCN-010. Stakeholder Interview Lab report. Internal review of Pedro’s requirements. The “Process and use of AI” and “Tasks and contributions” appendices, and the assumptions and dependencies of Part II. | 20% |
 
 ## Interview records
 

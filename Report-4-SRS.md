@@ -134,6 +134,23 @@ that show them:
 - **Criticality:** the application is not safety-critical: when it
   fails, students fall back on the channels they use today.
 
+#### Assumptions and dependencies
+
+If any of these changes, the requirements that depend on it must be
+reviewed.
+
+- UPorto agrees to connect the platform to its single sign-on
+  (`REQ-SYS-025`).
+- UPorto tells the platform who is currently enrolled and when an
+  enrolment ends (`REQ-SYS-028`, `REQ-QLT-024`).
+- Enough community moderators are available to decide on reports within
+  the moderation time limit (`REQ-QLT-027`).
+- Student associations supply their support initiatives, and a moderator
+  keeps the active ones up to date (`REQ-SYS-012`, `REQ-QLT-030`).
+- Tasks are carried out in person, outside the platform.
+- The needs come from simulated and role-played stakeholders, so real
+  students may change them.
+
 ### Definitions
 
 The definitions and acronyms of [Part
@@ -159,17 +176,16 @@ give or receive help.
 
 **<a
 href="https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/issues/10"
-id="req-sys-001">REQ-SYS-001</a>** When half of the time between a help
-request’s publication and the start of its time window has passed and
-the request has no offer, the system shall send the student seeking help
-a notification offering two actions: change the request’s time window,
-or show the request to all helpers.
+id="req-sys-001">REQ-SYS-001</a>** When half of the time between an open
+help request’s publication and the start of its time window has passed
+and the request has no pending offer, the system shall notify the
+student seeking help that nobody has offered.
 
 **<a
 href="https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/issues/29"
 id="req-sys-002">REQ-SYS-002</a>** The system shall reject publication
-of a help request that lacks a task description, a date or time window,
-or an estimated duration.
+of a help request that lacks a task description, a time window or an
+estimated duration.
 
 **<a
 href="https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/issues/33"
@@ -181,15 +197,17 @@ within one of the helper’s availability slots before the other requests.
 href="https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/issues/58"
 id="req-sys-004">REQ-SYS-004</a>** The system shall keep each offer in
 one of the states pending, accepted, declined or closed, and shall
-notify the student who made the offer whenever the state changes.
+notify the student who made the offer whenever the state changes, naming
+the help request and the new state.
 
 **<a
 href="https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/issues/59"
 id="req-sys-005">REQ-SYS-005</a>** If the student seeking help changes
-the task description, time window or estimated duration after a helper
-has accepted, the system shall notify the helper and shall keep the task
-assigned to the helper only if the helper confirms the new details
-within 25% of the time between the change and the start of the task.
+the task description, time window or estimated duration after accepting
+an offer, the system shall notify the student whose offer was accepted
+and shall keep the task assigned to that student only if they confirm
+the new details within 25% of the time between the change and the start
+of the help request’s time window, as it is after the change.
 
 **<a
 href="https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/issues/23"
@@ -238,8 +256,8 @@ on it before.
 **<a
 href="https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/issues/214"
 id="req-sys-027">REQ-SYS-027</a>** When a help request is published, the
-system shall notify every helper whose availability slots cover the
-request’s time window.
+system shall notify every other student whose availability slots cover
+the request’s time window.
 
 **<a
 href="https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/issues/292"
@@ -248,15 +266,27 @@ to block their help request or offer, the system shall make the appeal,
 the blocked submission, and the original blocking reason available to a
 designated community moderator for review.
 
+**<a
+href="https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/issues/341"
+id="req-sys-031">REQ-SYS-031</a>** While an open help request has no
+pending or accepted offer, the system shall let the student who
+published it change its time window.
+
+**<a
+href="https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/issues/342"
+id="req-sys-032">REQ-SYS-032</a>** When a help request receives an
+offer, the system shall notify the student who published it, naming the
+help request.
+
 ### Performance requirements
 
 **<a
 href="https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/issues/223"
 id="req-qlt-022">REQ-QLT-022</a>** The system shall deliver each
-notification required by \#10 REQ-SYS-001, \#58 REQ-SYS-004 and \#214
-REQ-SYS-027 within the notification delay limit of the event that
-triggers it, in at least 95% of cases. The notification delay limit is 1
-minute.
+notification required by \#10 REQ-SYS-001, \#342 REQ-SYS-032, \#58
+REQ-SYS-004, \#59 REQ-SYS-005 and \#214 REQ-SYS-027 within the
+notification delay limit of the event that triggers it, in at least 95%
+of cases for each of them. The notification delay limit is 1 minute.
 
 **<a
 href="https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/issues/322"
@@ -270,11 +300,12 @@ limit is 24 hours.
 
 **<a
 href="https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/issues/224"
-id="req-qlt-023">REQ-QLT-023</a>** A student who has not used the
-platform before shall be able to publish a help request with its task
-description, time window and estimated duration within the publishing
-time limit, and at least 9 out of 10 such students shall succeed. The
-publishing time limit is 2 minutes.
+id="req-qlt-023">REQ-QLT-023</a>** The system shall enable at least 9
+out of 10 students who have not used the platform before to publish a
+help request with its task description, time window and estimated
+duration, without help, within the publishing time limit, counted from
+opening the form to create a help request. The publishing time limit is
+2 minutes.
 
 **<a
 href="https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/issues/327"
@@ -303,14 +334,18 @@ and Level AA success criterion of WCAG 2.1 on every page.
 
 ### Interface requirements
 
+No interface requirement has been specified yet. The interfaces known so
+far are described under Product perspective.
+
 ### Logical database requirements
 
 **<a
 href="https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/issues/60"
 id="req-sys-006">REQ-SYS-006</a>** The system shall store, for each
-helper, zero or more weekly availability slots, each made of a day of
-the week, a start time and an end time, and shall accept the addition,
-change or removal of each slot by that helper at any time.
+student, zero or more weekly availability slots, each made of a day of
+the week, a start time and a later end time on the same day, and shall
+accept the addition, change or removal of each slot by that student at
+any time.
 
 **<a
 href="https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/issues/71"
@@ -333,11 +368,20 @@ database.
 
 ### Design constraints
 
+No design constraint was elicited beyond sign-in through UPorto single
+sign-on, which is specified under Security (`REQ-SYS-025`).
+
 ### Standards compliance
+
+The one standard made binding so far, WCAG 2.1 Level AA, is specified
+under Usability requirements (`REQ-QLT-036`). EU data protection law
+applies (see Limitations), but no requirement addresses it.
 
 ### Software system attributes
 
 #### Reliability
+
+No reliability requirement was elicited.
 
 #### Service availability
 
@@ -408,6 +452,8 @@ person as currently enrolled at the University of Porto (UPorto).
 
 #### Maintainability
 
+No maintainability requirement was elicited.
+
 #### Portability
 
 **<a
@@ -426,6 +472,8 @@ student’s input back; the interface is the web content (HTML, CSS and
 JavaScript) the browser implements, as its maker documents it.
 
 #### Other attributes
+
+No other attribute was elicited.
 
 ### Supporting information
 

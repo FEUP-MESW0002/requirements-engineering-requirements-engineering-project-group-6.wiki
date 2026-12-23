@@ -172,16 +172,15 @@ to deal with peers they don’t already know.
 
 **<a
 href="https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/issues/141"
-id="g-006">G-006</a>** Before a helper commits to a help request, the
-student seeking help and the student providing help agree on what the
-task is, when it happens, roughly how long it takes and what, if
-anything, is given in return, and both keep the same agreed details if
-the request changes afterwards.
+id="g-006">G-006</a>** Before an offer is accepted, the student seeking
+help and the student providing help agree on what the task is, when it
+happens and how long it is expected to take. If the student seeking help
+changes any of these afterwards, the student providing help keeps the
+task only by agreeing to the new details.
 
 This goal covers what the two students agree for each individual help
-request. Which kinds of tasks the platform accepts, and how a help
-request is written (including stating the return offered), are covered
-by \#20 G-004.
+request. Which kinds of tasks the platform accepts is covered by \#217
+G-010.
 
 **<a
 href="https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/issues/147"
@@ -287,6 +286,9 @@ with on the platform to be currently enrolled at the University of Porto
 
 ### System operational constraints
 
+No operational constraint was elicited beyond the policies and rules
+above.
+
 ### System operational modes and states
 
 The platform has one mode of operation. No peak, degraded or maintenance
@@ -299,6 +301,9 @@ help was given as agreed. A task whose helper cancels goes back to
 waiting for a helper (`SCN-007`).
 
 ### System operational quality
+
+No stakeholder quality requirement was elicited; the quality
+requirements derived from the stakeholder needs are in Part II.
 
 ## User requirements
 
@@ -317,20 +322,21 @@ platform were not elicited.
 **<a
 href="https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/issues/9"
 id="req-stk-001">REQ-STK-001</a>** A student who asks for help needs to
-be told if nobody has offered to help before half of the time until the
-task has passed, and to be able to widen the help request then.
+be told in time when their open help request has no pending offer:
+before half of the time until the start of its time window has passed.
 
 **<a
 href="https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/issues/28"
-id="req-stk-002">REQ-STK-002</a>** Before a helper commits to a task,
-the seeker and the helper need to know what the task is, when it happens
-and roughly how long it takes.
+id="req-stk-002">REQ-STK-002</a>** Before a student providing help makes
+an offer, the student seeking help and the student providing help need
+to know what the task is, when it happens and how long it is expected to
+take.
 
 **<a
 href="https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/issues/31"
 id="req-stk-003">REQ-STK-003</a>** A student who asks for help needs the
-request to reach helpers who are actually free at the time the task
-happens.
+request to reach the helpers who have said they are usually free at the
+time it happens.
 
 **<a
 href="https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/issues/67"
@@ -358,16 +364,16 @@ to make other arrangements.
 
 **<a
 href="https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/issues/211"
-id="req-stk-020">REQ-STK-020</a>** A student who offers to help needs to
-know what happened to the offer: accepted, declined, or closed because
-the help request was filled or withdrawn.
+id="req-stk-020">REQ-STK-020</a>** A student who made an offer needs to
+be told what happened to it: accepted, declined, closed because the help
+request was filled or withdrawn, or still unanswered when the request’s
+time window starts.
 
 **<a
 href="https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/issues/212"
-id="req-stk-021">REQ-STK-021</a>** A student who offers to help needs to
-be able to say on which days of the week, and between which times, they
-are usually free, and to change or remove each of those times on its
-own.
+id="req-stk-021">REQ-STK-021</a>** A student needs to be able to say on
+which days of the week, and between which times, they are usually free,
+and to change or remove each of those times on its own.
 
 **<a
 href="https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/issues/219"
@@ -404,6 +410,11 @@ href="https://github.com/FEUP-MESW0002/requirements-engineering-requirements-eng
 id="req-stk-027">REQ-STK-027</a>** Before agreeing to a task, a student
 needs to review the other student’s completed task history and available
 feedback.
+
+**<a
+href="https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/issues/340"
+id="req-stk-028">REQ-STK-028</a>** A student whose open help request has
+no pending offer needs to be able to move its time window.
 
 ## Detailed life-cycle concepts of the proposed system
 
