@@ -1,6 +1,6 @@
 # Report
 
-Generated from `report/` at version `delivery-0.1-256-g85d3d3e`. Edit the files there, not these pages.
+Generated from `report/` at version `delivery-final`. Edit the files there, not these pages.
 
 - [Introduction](Report-1-Introduction)
 - [Process](Report-2-Process)
