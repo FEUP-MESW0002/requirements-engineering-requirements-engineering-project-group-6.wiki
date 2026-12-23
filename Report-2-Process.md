@@ -268,6 +268,10 @@ by tagging baselines and linking the issues they include ([MESW0002
 Requirements Engineering 2025, sec. 5](#ref-leanrmgithub)); milestones
 give us that link. Each delivered version of this report is a
 `delivery-*` tag of the repository, whose version the title page prints.
+Version v1.0, the baseline after validation (the validation workshop and
+the internal review), is recorded in issue
+[BL-01](https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/issues/344)
+and delivered as the `delivery-final` tag.
 
 ### Definition of Ready and Done
 

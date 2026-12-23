@@ -6,9 +6,8 @@
 
 ### Purpose
 
-This part specifies the software of the Local Service & Errand Helper
-Network: what it must do, and how well, so that the stakeholder
-requirements of [Part
+This part specifies the software of PeerUP: what it must do, and how
+well, so that the stakeholder requirements of [Part
 I](Report-3-StRS#part-i-stakeholder-requirements-specification-strs) are met. It is
 the basis for designing and verifying the software.
 
@@ -19,14 +18,14 @@ the platform is software only, so a SyRS would repeat this SRS.
 
 ### Scope
 
-The software product is the **Local Service & Errand Helper Network**, a
-platform for UPorto students. It lets a student publish a help request
-for an everyday task, lets other students find requests that fit their
-availability and the kinds of task they are willing to do, and supports
-offering help, agreeing the task, cancelling, confirming completion and
-leaving feedback. It admits only students currently enrolled at UPorto,
-blocks illegal and inappropriate content, and lists the active support
-initiatives of the student associations.
+The software product is **PeerUP**, a local service and errand helper
+network: a platform for UPorto students. It lets a student publish a
+help request for an everyday task, lets other students find requests
+that fit their availability and the kinds of task they are willing to
+do, and supports offering help, agreeing the task, cancelling,
+confirming completion and leaving feedback. It admits only students
+currently enrolled at UPorto, blocks illegal and inappropriate content,
+and lists the active support initiatives of the student associations.
 
 Its application is voluntary peer help: students get timely help from a
 peer who is free (`G-003`), agree what a task involves before committing
@@ -179,7 +178,7 @@ href="https://github.com/FEUP-MESW0002/requirements-engineering-requirements-eng
 id="req-sys-001">REQ-SYS-001</a>** When half of the time between an open
 help request’s publication and the start of its time window has passed
 and the request has no pending offer, the system shall notify the
-student seeking help that nobody has offered.
+student seeking help that the request has no pending offer.
 
 **<a
 href="https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/issues/29"
@@ -198,7 +197,9 @@ href="https://github.com/FEUP-MESW0002/requirements-engineering-requirements-eng
 id="req-sys-004">REQ-SYS-004</a>** The system shall keep each offer in
 one of the states pending, accepted, declined or closed, and shall
 notify the student who made the offer whenever the state changes, naming
-the help request and the new state.
+the help request and the new state. A pending offer becomes closed when
+another offer on the help request is accepted, the request is withdrawn,
+or its time window starts.
 
 **<a
 href="https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/issues/59"
@@ -238,6 +239,16 @@ href="https://github.com/FEUP-MESW0002/requirements-engineering-requirements-eng
 id="req-sys-017">REQ-SYS-017</a>** When a student submits a help request
 or offer, the system shall check it against the prohibited-content rules
 below and block publication if any rule applies.
+
+**Prohibited-content rules**
+
+These rules are based on the examples in \#39 (SCN-006); agreed by the
+team as the initial scope.
+
+1.  Block submissions that request or offer the sale of illegal
+    substances.
+2.  Block submissions that request or offer exam solutions for academic
+    misconduct.
 
 **<a
 href="https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/issues/110"

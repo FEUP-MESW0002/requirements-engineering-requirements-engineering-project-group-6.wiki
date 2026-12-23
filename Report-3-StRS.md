@@ -322,8 +322,9 @@ platform were not elicited.
 **<a
 href="https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/issues/9"
 id="req-stk-001">REQ-STK-001</a>** A student who asks for help needs to
-be told in time when their open help request has no pending offer:
-before half of the time until the start of its time window has passed.
+be told when half of the time between publishing their open help request
+and the start of its time window has passed and the request has no
+pending offer.
 
 **<a
 href="https://github.com/FEUP-MESW0002/requirements-engineering-requirements-engineering-project-group-6/issues/28"

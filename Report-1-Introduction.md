@@ -2,10 +2,10 @@
 
 ## Purpose
 
-This report specifies the requirements of the Local Service & Errand
-Helper Network: a platform where students of the University of Porto
-(UPorto) help each other with everyday tasks, such as moving furniture
-or a grocery run, as voluntary peer help. It records what the
+This report specifies the requirements of PeerUP, a local service and
+errand helper network: a platform where students of the University of
+Porto (UPorto) help each other with everyday tasks, such as moving
+furniture or a grocery run, as voluntary peer help. It records what the
 stakeholders need from the platform, what the software must do to meet
 those needs, and how we found and manage both.
 
